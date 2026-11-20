@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hcircumflex.smcp" format="2">
+  <advance width="1151"/>
+  <anchor x="581" y="1190" name="Anchor-0"/>
+  <anchor x="595" y="-21" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="958" y="566" type="line"/>
+      <point x="970" y="517" type="line"/>
+      <point x="183" y="523" type="line"/>
+      <point x="176" y="566" type="line"/>
+    </contour>
+    <contour>
+      <point x="233" y="1099" type="line"/>
+      <point x="211" y="-25" type="line"/>
+      <point x="169" y="-22" type="line"/>
+      <point x="198" y="1099" type="line"/>
+    </contour>
+    <contour>
+      <point x="957" y="1068" type="line"/>
+      <point x="957" y="-12" type="line"/>
+      <point x="926" y="-14" type="line"/>
+      <point x="917" y="1071" type="line"/>
+    </contour>
+    <contour>
+      <point x="590" y="1473" type="line"/>
+      <point x="799" y="1212" type="line"/>
+      <point x="797" y="1201" type="line"/>
+      <point x="732" y="1189" type="line"/>
+      <point x="574" y="1396" type="line"/>
+      <point x="433" y="1203" type="line"/>
+      <point x="368" y="1202" type="line"/>
+      <point x="370" y="1216" type="line"/>
+      <point x="559" y="1461" type="line"/>
+    </contour>
+  </outline>
+</glyph>

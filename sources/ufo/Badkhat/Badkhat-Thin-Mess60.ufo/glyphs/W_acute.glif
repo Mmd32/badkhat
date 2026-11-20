@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wacute" format="2">
+  <advance width="1725"/>
+  <unicode hex="1E82"/>
+  <anchor x="902" y="1498" name="Anchor-0"/>
+  <anchor x="878" y="28" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="530" y="328" type="line"/>
+      <point x="866" y="1356" type="line"/>
+      <point x="921" y="1356" type="line"/>
+      <point x="868" y="1120" type="line"/>
+      <point x="486" y="24" type="line"/>
+      <point x="440" y="28" type="line"/>
+    </contour>
+    <contour>
+      <point x="193" y="1346" type="line"/>
+      <point x="416" y="332" type="line"/>
+      <point x="487" y="24" type="line"/>
+      <point x="429" y="29" type="line"/>
+      <point x="138" y="1346" type="line"/>
+    </contour>
+    <contour>
+      <point x="1294" y="329" type="line"/>
+      <point x="1627" y="1310" type="line"/>
+      <point x="1687" y="1310" type="line"/>
+      <point x="1276" y="-9" type="line"/>
+      <point x="1222" y="-6" type="line"/>
+    </contour>
+    <contour>
+      <point x="924" y="1357" type="line"/>
+      <point x="1200" y="320" type="line"/>
+      <point x="1268" y="-9" type="line"/>
+      <point x="1219" y="-6" type="line"/>
+      <point x="933" y="1118" type="line"/>
+      <point x="866" y="1357" type="line"/>
+    </contour>
+    <contour>
+      <point x="897" y="1450" type="line"/>
+      <point x="1021" y="1719" type="line"/>
+      <point x="1081" y="1720" type="line"/>
+      <point x="953" y="1461" type="line"/>
+    </contour>
+  </outline>
+</glyph>

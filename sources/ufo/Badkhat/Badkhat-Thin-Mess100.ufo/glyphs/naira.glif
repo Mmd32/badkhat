@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira" format="2">
+  <advance width="1422"/>
+  <unicode hex="20A6"/>
+  <outline>
+    <contour>
+      <point x="1421" y="830" type="line"/>
+      <point x="1417" y="769" type="line"/>
+      <point x="1" y="758" type="line"/>
+      <point x="3" y="802" type="line"/>
+    </contour>
+    <contour>
+      <point x="1455" y="504" type="line"/>
+      <point x="1454" y="458" type="line"/>
+      <point x="-13" y="499" type="line"/>
+      <point x="-7" y="550" type="line"/>
+    </contour>
+    <contour>
+      <point x="1323" y="1317" type="line"/>
+      <point x="1176" y="30" type="line"/>
+      <point x="1113" y="22" type="line"/>
+      <point x="300" y="1218" type="line"/>
+      <point x="211" y="11" type="line"/>
+      <point x="164" y="17" type="line"/>
+      <point x="260" y="1324" type="line"/>
+      <point x="324" y="1321" type="line"/>
+      <point x="1133" y="127" type="line"/>
+      <point x="1263" y="1326" type="line"/>
+    </contour>
+  </outline>
+</glyph>

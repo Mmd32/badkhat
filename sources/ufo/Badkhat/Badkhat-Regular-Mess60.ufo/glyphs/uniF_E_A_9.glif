@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFEA9" format="2">
+  <advance width="1019"/>
+  <unicode hex="FEA9"/>
+  <anchor x="555" y="-215" name="Anchor-2"/>
+  <anchor x="435" y="1237" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="367" y="156" type="qcurve"/>
+      <point x="310" y="152"/>
+      <point x="195" y="214"/>
+      <point x="152" y="228" type="qcurve"/>
+      <point x="125" y="62" type="line"/>
+      <point x="200" y="24"/>
+      <point x="340" y="9"/>
+      <point x="416" y="23" type="qcurve"/>
+      <point x="577" y="17"/>
+      <point x="803" y="205"/>
+      <point x="878" y="333"/>
+      <point x="958" y="512" type="qcurve"/>
+      <point x="1007" y="614"/>
+      <point x="845" y="698"/>
+      <point x="707" y="859"/>
+      <point x="492" y="1044"/>
+      <point x="370" y="1100" type="qcurve"/>
+      <point x="299" y="919" type="line"/>
+      <point x="412" y="867"/>
+      <point x="602" y="674"/>
+      <point x="801" y="557"/>
+      <point x="795" y="495" type="qcurve"/>
+      <point x="758" y="402"/>
+      <point x="673" y="272"/>
+      <point x="518" y="225"/>
+    </contour>
+  </outline>
+</glyph>

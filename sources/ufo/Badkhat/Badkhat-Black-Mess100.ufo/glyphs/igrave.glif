@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="igrave" format="2">
+  <advance width="543"/>
+  <unicode hex="00EC"/>
+  <anchor x="166" y="1154" name="Anchor-0"/>
+  <anchor x="233" y="-20" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="499" y="964" type="line"/>
+      <point x="363" y="-23" type="line"/>
+      <point x="154" y="-15" type="line"/>
+      <point x="101" y="910" type="line"/>
+    </contour>
+    <contour>
+      <point x="311" y="1459" type="line"/>
+      <point x="461" y="1060" type="line"/>
+      <point x="112" y="997" type="line"/>
+      <point x="-95" y="1409" type="line"/>
+    </contour>
+  </outline>
+</glyph>

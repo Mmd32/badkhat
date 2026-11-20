@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aogonek.smcp" format="2">
+  <advance width="984"/>
+  <anchor x="564" y="1218" name="Anchor-0"/>
+  <anchor x="548" y="-17" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="466" y="947" type="line"/>
+      <point x="87" y="0" type="line"/>
+      <point x="29" y="9" type="line"/>
+      <point x="467" y="1061" type="line"/>
+      <point x="518" y="1072" type="line"/>
+    </contour>
+    <contour>
+      <point x="896" y="1" type="line"/>
+      <point x="501" y="949" type="line"/>
+      <point x="481" y="1064" type="line"/>
+      <point x="534" y="1077" type="line"/>
+      <point x="958" y="1" type="line"/>
+    </contour>
+    <contour>
+      <point x="809" y="376" type="line"/>
+      <point x="811" y="328" type="line"/>
+      <point x="198" y="301" type="line"/>
+      <point x="196" y="352" type="line"/>
+    </contour>
+    <contour>
+      <point x="913" y="20" type="qcurve"/>
+      <point x="955" y="1" type="line"/>
+      <point x="870" y="-47"/>
+      <point x="744" y="-139"/>
+      <point x="750" y="-212" type="qcurve"/>
+      <point x="751" y="-251"/>
+      <point x="785" y="-312"/>
+      <point x="838" y="-325" type="qcurve"/>
+      <point x="883" y="-325"/>
+      <point x="947" y="-296"/>
+      <point x="968" y="-282" type="qcurve"/>
+      <point x="984" y="-326" type="line"/>
+      <point x="964" y="-340"/>
+      <point x="889" y="-373"/>
+      <point x="835" y="-374" type="qcurve"/>
+      <point x="764" y="-360"/>
+      <point x="682" y="-295"/>
+      <point x="687" y="-216" type="qcurve"/>
+      <point x="691" y="-166"/>
+      <point x="752" y="-82"/>
+      <point x="851" y="-13"/>
+    </contour>
+  </outline>
+</glyph>

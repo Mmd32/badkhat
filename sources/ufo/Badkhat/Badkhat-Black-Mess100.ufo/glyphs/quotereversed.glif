@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotereversed" format="2">
+  <advance width="404"/>
+  <unicode hex="201B"/>
+  <outline>
+    <contour>
+      <point x="100" y="1417" type="line"/>
+      <point x="370" y="1426" type="line"/>
+      <point x="232" y="1237" type="line"/>
+      <point x="264" y="1152"/>
+      <point x="388" y="1007"/>
+      <point x="341" y="949" type="qcurve"/>
+      <point x="252" y="851" type="line"/>
+      <point x="201" y="877"/>
+      <point x="83" y="1006"/>
+      <point x="77" y="1143"/>
+      <point x="97" y="1242" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

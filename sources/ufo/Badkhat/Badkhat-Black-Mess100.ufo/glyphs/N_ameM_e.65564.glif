@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="NameMe.65564" format="2">
+  <advance width="536"/>
+  <outline>
+    <contour>
+      <point x="89" y="1136" type="line"/>
+      <point x="154" y="421" type="line"/>
+      <point x="137" y="211"/>
+      <point x="335" y="-50"/>
+      <point x="530" y="-2" type="qcurve"/>
+      <point x="554" y="0" type="line"/>
+      <point x="554" y="288" type="line"/>
+      <point x="530" y="288" type="line"/>
+      <point x="457" y="296"/>
+      <point x="423" y="351"/>
+      <point x="408" y="456" type="qcurve"/>
+      <point x="419" y="1162" type="line"/>
+    </contour>
+  </outline>
+</glyph>

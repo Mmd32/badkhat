@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0069.ccmp" format="2">
+  <advance width="543"/>
+  <anchor x="256" y="1179" name="Anchor-0"/>
+  <anchor x="222" y="-4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="512" y="1004" type="line"/>
+      <point x="381" y="2" type="line"/>
+      <point x="83" y="33" type="line"/>
+      <point x="142" y="990" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rcaron" format="2">
+  <advance width="637"/>
+  <unicode hex="0159"/>
+  <anchor x="349" y="1184" name="Anchor-0"/>
+  <anchor x="198" y="28" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="203" y="849" type="line"/>
+      <point x="188" y="9" type="line"/>
+      <point x="145" y="0" type="line"/>
+      <point x="176" y="996" type="line"/>
+      <point x="213" y="995" type="line"/>
+    </contour>
+    <contour>
+      <point x="589" y="994" type="qcurve"/>
+      <point x="580" y="952" type="line"/>
+      <point x="563" y="951"/>
+      <point x="527" y="952"/>
+      <point x="509" y="951" type="qcurve"/>
+      <point x="410" y="956"/>
+      <point x="249" y="870"/>
+      <point x="178" y="659"/>
+      <point x="196" y="534" type="qcurve"/>
+      <point x="157" y="526" type="line"/>
+      <point x="153" y="681"/>
+      <point x="224" y="905"/>
+      <point x="398" y="995"/>
+      <point x="512" y="994" type="qcurve"/>
+      <point x="535" y="996"/>
+      <point x="573" y="997"/>
+    </contour>
+    <contour>
+      <point x="234" y="1425" type="line"/>
+      <point x="354" y="1185" type="line"/>
+      <point x="568" y="1423" type="line"/>
+      <point x="609" y="1433" type="line"/>
+      <point x="607" y="1421" type="line"/>
+      <point x="374" y="1130" type="line"/>
+      <point x="320" y="1132" type="line"/>
+      <point x="169" y="1402" type="line"/>
+      <point x="169" y="1414" type="line"/>
+    </contour>
+  </outline>
+</glyph>

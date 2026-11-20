@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecaron.smcp" format="2">
+  <advance width="912"/>
+  <anchor x="510" y="1256" name="Anchor-0"/>
+  <anchor x="535" y="-27" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="896" y="244" type="line"/>
+      <point x="893" y="2" type="line"/>
+      <point x="256" y="14" type="line"/>
+      <point x="265" y="244" type="line"/>
+    </contour>
+    <contour>
+      <point x="430" y="1084" type="line"/>
+      <point x="371" y="-12" type="line"/>
+      <point x="13" y="-1" type="line"/>
+      <point x="148" y="1075" type="line"/>
+    </contour>
+    <contour>
+      <point x="810" y="701" type="line"/>
+      <point x="815" y="484" type="line"/>
+      <point x="301" y="413" type="line"/>
+      <point x="267" y="656" type="line"/>
+    </contour>
+    <contour>
+      <point x="898" y="1083" type="line"/>
+      <point x="896" y="844" type="line"/>
+      <point x="234" y="822" type="line"/>
+      <point x="321" y="1032" type="line"/>
+    </contour>
+    <contour>
+      <point x="406" y="1486" type="line"/>
+      <point x="514" y="1360" type="line"/>
+      <point x="616" y="1421" type="line"/>
+      <point x="926" y="1457" type="line"/>
+      <point x="926" y="1447" type="line"/>
+      <point x="582" y="1202" type="line"/>
+      <point x="479" y="1168" type="line"/>
+      <point x="114" y="1406" type="line"/>
+      <point x="125" y="1439" type="line"/>
+    </contour>
+  </outline>
+</glyph>

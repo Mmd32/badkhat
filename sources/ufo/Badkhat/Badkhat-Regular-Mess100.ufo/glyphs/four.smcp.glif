@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.smcp" format="2">
+  <advance width="967"/>
+  <outline>
+    <contour>
+      <point x="860" y="369" type="line"/>
+      <point x="886" y="242" type="line"/>
+      <point x="156" y="163" type="line"/>
+      <point x="153" y="294" type="line"/>
+      <point x="516" y="1093" type="line"/>
+      <point x="656" y="1082" type="line"/>
+      <point x="469" y="856" type="line"/>
+      <point x="301" y="358" type="line"/>
+    </contour>
+    <contour>
+      <point x="714" y="1082" type="line"/>
+      <point x="795" y="3" type="line"/>
+      <point x="643" y="18" type="line"/>
+      <point x="521" y="1100" type="line"/>
+    </contour>
+  </outline>
+</glyph>

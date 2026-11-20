@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E37" format="2">
+  <advance width="524"/>
+  <anchor x="267" y="1567" name="Anchor-0"/>
+  <anchor x="220" y="1" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="446" y="1410" type="line"/>
+      <point x="411" y="-5" type="line"/>
+      <point x="82" y="-1" type="line"/>
+      <point x="152" y="1418" type="line"/>
+    </contour>
+    <contour>
+      <point x="71" y="-209" type="qcurve"/>
+      <point x="71" y="-149"/>
+      <point x="168" y="-70"/>
+      <point x="245" y="-70" type="qcurve"/>
+      <point x="322" y="-70"/>
+      <point x="419" y="-149"/>
+      <point x="419" y="-209" type="qcurve"/>
+      <point x="419" y="-268"/>
+      <point x="322" y="-347"/>
+      <point x="245" y="-347" type="qcurve"/>
+      <point x="168" y="-347"/>
+      <point x="71" y="-268"/>
+    </contour>
+  </outline>
+</glyph>

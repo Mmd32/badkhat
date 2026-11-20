@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rcommaaccent.smcp" format="2">
+  <advance width="1021"/>
+  <anchor x="565" y="1235" name="Anchor-0"/>
+  <anchor x="419" y="-22" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="187" y="1097" type="line"/>
+      <point x="620" y="1144" type="line"/>
+      <point x="778" y="1125"/>
+      <point x="882" y="860"/>
+      <point x="881" y="701" type="qcurve"/>
+      <point x="853" y="596"/>
+      <point x="758" y="548"/>
+      <point x="638" y="553"/>
+      <point x="567" y="507" type="qcurve"/>
+      <point x="532" y="447" type="line"/>
+      <point x="337" y="436" type="line"/>
+      <point x="360" y="610" type="line"/>
+      <point x="526" y="605" type="line"/>
+      <point x="581" y="592"/>
+      <point x="616" y="598"/>
+      <point x="664" y="629"/>
+      <point x="678" y="708" type="qcurve"/>
+      <point x="721" y="826"/>
+      <point x="661" y="977"/>
+      <point x="622" y="982" type="qcurve"/>
+      <point x="410" y="959" type="line"/>
+      <point x="259" y="10" type="line"/>
+      <point x="108" y="56" type="line"/>
+    </contour>
+    <contour>
+      <point x="699" y="22" type="line"/>
+      <point x="495" y="539" type="line"/>
+      <point x="611" y="566" type="line"/>
+      <point x="982" y="61" type="line"/>
+      <point x="957" y="55" type="line"/>
+    </contour>
+    <contour>
+      <point x="583" y="-92" type="line"/>
+      <point x="497" y="-155" type="line"/>
+      <point x="490" y="-259"/>
+      <point x="381" y="-374"/>
+      <point x="295" y="-368" type="qcurve"/>
+      <point x="251" y="-332" type="line"/>
+      <point x="289" y="-266"/>
+      <point x="374" y="-171"/>
+      <point x="413" y="-146" type="qcurve"/>
+      <point x="495" y="-86" type="line"/>
+    </contour>
+  </outline>
+</glyph>

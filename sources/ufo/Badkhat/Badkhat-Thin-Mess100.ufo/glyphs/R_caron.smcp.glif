@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rcaron.smcp" format="2">
+  <advance width="1067"/>
+  <anchor x="494" y="1232" name="Anchor-0"/>
+  <anchor x="471" y="22" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="152" y="1069" type="line"/>
+      <point x="528" y="1093" type="line"/>
+      <point x="693" y="1112"/>
+      <point x="928" y="937"/>
+      <point x="937" y="773" type="qcurve"/>
+      <point x="933" y="690"/>
+      <point x="858" y="561"/>
+      <point x="734" y="456"/>
+      <point x="659" y="444" type="qcurve"/>
+      <point x="630" y="434" type="line"/>
+      <point x="165" y="447" type="line"/>
+      <point x="156" y="505" type="line"/>
+      <point x="574" y="487" type="line"/>
+      <point x="688" y="486"/>
+      <point x="826" y="576"/>
+      <point x="896" y="702"/>
+      <point x="897" y="775" type="qcurve"/>
+      <point x="880" y="909"/>
+      <point x="683" y="1065"/>
+      <point x="528" y="1050" type="qcurve"/>
+      <point x="199" y="1027" type="line"/>
+      <point x="218" y="8" type="line"/>
+      <point x="174" y="10" type="line"/>
+    </contour>
+    <contour>
+      <point x="906" y="3" type="line"/>
+      <point x="605" y="453" type="line"/>
+      <point x="671" y="456" type="line"/>
+      <point x="970" y="10" type="line"/>
+      <point x="969" y="1" type="line"/>
+    </contour>
+    <contour>
+      <point x="305" y="1421" type="line"/>
+      <point x="496" y="1236" type="line"/>
+      <point x="653" y="1424" type="line"/>
+      <point x="694" y="1422" type="line"/>
+      <point x="692" y="1414" type="line"/>
+      <point x="517" y="1195" type="line"/>
+      <point x="465" y="1186" type="line"/>
+      <point x="249" y="1412" type="line"/>
+      <point x="251" y="1422" type="line"/>
+    </contour>
+  </outline>
+</glyph>

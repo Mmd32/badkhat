@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECB.ccmp" format="2">
+  <advance width="472"/>
+  <anchor x="240" y="1189" name="Anchor-0"/>
+  <anchor x="250" y="22" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="321" y="1017" type="line"/>
+      <point x="311" y="17" type="line"/>
+      <point x="166" y="-18" type="line"/>
+      <point x="159" y="1035" type="line"/>
+    </contour>
+    <contour>
+      <point x="155" y="-208" type="qcurve"/>
+      <point x="150" y="-156"/>
+      <point x="198" y="-98"/>
+      <point x="244" y="-90" type="qcurve"/>
+      <point x="292" y="-90"/>
+      <point x="348" y="-146"/>
+      <point x="351" y="-195" type="qcurve"/>
+      <point x="366" y="-234"/>
+      <point x="311" y="-294"/>
+      <point x="260" y="-305" type="qcurve"/>
+      <point x="209" y="-305"/>
+      <point x="147" y="-239"/>
+    </contour>
+  </outline>
+</glyph>

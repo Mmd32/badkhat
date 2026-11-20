@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron" format="2">
+  <advance width="576"/>
+  <unicode hex="012A"/>
+  <anchor x="291" y="1521" name="Anchor-0"/>
+  <anchor x="264" y="19" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="490" y="1350" type="line"/>
+      <point x="409" y="62" type="line"/>
+      <point x="144" y="-38" type="line"/>
+      <point x="136" y="1410" type="line"/>
+    </contour>
+    <contour>
+      <point x="609" y="1639" type="line"/>
+      <point x="609" y="1478" type="line"/>
+      <point x="-36" y="1478" type="line"/>
+      <point x="-36" y="1639" type="line"/>
+    </contour>
+  </outline>
+</glyph>

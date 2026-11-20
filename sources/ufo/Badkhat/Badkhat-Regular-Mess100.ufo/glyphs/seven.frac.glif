@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.frac" format="2">
+  <advance width="698"/>
+  <outline>
+    <contour>
+      <point x="595" y="1301" type="line"/>
+      <point x="592" y="1229" type="line"/>
+      <point x="274" y="620" type="line"/>
+      <point x="110" y="630" type="line"/>
+      <point x="440" y="1190" type="line"/>
+      <point x="84" y="1111" type="line"/>
+      <point x="86" y="1221" type="line"/>
+    </contour>
+  </outline>
+</glyph>

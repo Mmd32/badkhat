@@ -1,0 +1,33 @@
+FONTLOG for Badkhat
+===================
+
+Badkhat (بدخط, "bad handwriting") is a Persian and Latin display/UI typeface that looks as if
+someone with terrible handwriting scrawled it, built for the web and apps.
+
+- Scripts: Arabic script (Persian, Arabic, Urdu basic coverage), Latin. Same 834 code points and
+  OpenType features as Dastkhat.
+- Weights: 9 (Thin 100 to Black 900) plus a variable font (wght 100-900, MESS 0-100)
+- Builds: Main (Persian + Latin), FaNum (Latin digits show as ۰-۹), NoEn (no Latin letters)
+- Formats: TTF (static + variable), WOFF2
+
+Badkhat is a derivative of Dastkhat (Dastyar), which is a derivative of Vazirmatn (Saber Rastikerdar).
+All are SIL OFL 1.1. Latin glyphs derive from Roboto (Apache License 2.0). See THIRD-PARTY-NOTICES.txt.
+
+ChangeLog
+---------
+1.000 (2026-11-19)
+- First release. Generated from the Dastkhat UFO sources by sources/make_badkhat.py: smooth outline
+  wobble, shaky ink edges, per-glyph rotation/bounce/slant for non-joining glyphs, hand-stabbed
+  dots; joining edges pinned so cursive Persian still connects; metrics, kerning and features unchanged.
+- New MESS (messiness) axis 0-100 (default 60) next to wght; 9 masters. Per-class strength and an integrity check
+  (parts, dot gaps, ink area, shape overlap) keep every glyph legible. Regression tests in tests/.
+- Design: the base is now Dastkhat's round-dot cut (DastkhatDots), and a broad-nib stroke contrast (45 degrees) gives
+  the letters a pen-written look; dots are lumpy hand-made ovals.
+- Ink-edge roughness is now a smooth ripple (no kinks); letters that carry diacritics move less, and a test checks that
+  every diacritic stays attached to its letter. New lighter web file (Badkhat-Variable-core.woff2) via unicode-range.
+
+Known issues
+------------
+- Dots can touch in test renders at heavy weights; letters can break at MESS 100 in thin weights (display use only).
+- No contextual alternates (calt); no hand pass over glyphs by a type designer yet.
+- The jsDelivr CDN URL is untested from the build environment: pin a version tag.

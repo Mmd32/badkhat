@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06F1.tnum" format="2">
+  <advance width="1508"/>
+  <outline>
+    <contour>
+      <point x="939" y="47" type="line"/>
+      <point x="941" y="269" type="line"/>
+      <point x="967" y="574"/>
+      <point x="841" y="1184"/>
+      <point x="717" y="1404" type="qcurve"/>
+      <point x="583" y="1342" type="line"/>
+      <point x="624" y="1220"/>
+      <point x="695" y="868"/>
+      <point x="756" y="508"/>
+      <point x="762" y="270" type="qcurve"/>
+      <point x="761" y="16" type="line"/>
+    </contour>
+  </outline>
+</glyph>

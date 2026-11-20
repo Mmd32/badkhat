@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="NameMe.65583" format="2">
+  <advance width="438"/>
+  <outline>
+    <contour>
+      <point x="189" y="1206" type="qcurve"/>
+      <point x="96" y="1203" type="line"/>
+      <point x="129" y="1313"/>
+      <point x="210" y="1453"/>
+      <point x="316" y="1437" type="qcurve"/>
+      <point x="381" y="1434"/>
+      <point x="432" y="1384"/>
+      <point x="431" y="1338" type="qcurve"/>
+      <point x="430" y="1289"/>
+      <point x="357" y="1236"/>
+      <point x="231" y="1216"/>
+    </contour>
+    <contour>
+      <point x="-18" y="1245" type="line"/>
+      <point x="7" y="1213"/>
+      <point x="127" y="1164"/>
+      <point x="178" y="1170" type="qcurve"/>
+      <point x="190" y="1176" type="line"/>
+      <point x="242" y="1192"/>
+      <point x="387" y="1215"/>
+      <point x="459" y="1281"/>
+      <point x="459" y="1344" type="qcurve"/>
+      <point x="459" y="1405"/>
+      <point x="389" y="1482"/>
+      <point x="301" y="1484" type="qcurve"/>
+      <point x="210" y="1487"/>
+      <point x="109" y="1359"/>
+      <point x="59" y="1219" type="qcurve"/>
+      <point x="36" y="1236"/>
+      <point x="4" y="1262"/>
+      <point x="-11" y="1275" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

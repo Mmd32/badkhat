@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ygrave.smcp" format="2">
+  <advance width="978"/>
+  <anchor x="506" y="1246" name="Anchor-0"/>
+  <anchor x="498" y="-12" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="518" y="472" type="line"/>
+      <point x="911" y="1126" type="line"/>
+      <point x="969" y="1134" type="line"/>
+      <point x="536" y="417" type="line"/>
+      <point x="480" y="415" type="line"/>
+    </contour>
+    <contour>
+      <point x="75" y="1121" type="line"/>
+      <point x="477" y="471" type="line"/>
+      <point x="532" y="416" type="line"/>
+      <point x="474" y="413" type="line"/>
+      <point x="19" y="1113" type="line"/>
+    </contour>
+    <contour>
+      <point x="585" y="462" type="line"/>
+      <point x="442" y="85" type="line"/>
+      <point x="394" y="100" type="line"/>
+      <point x="511" y="449" type="line"/>
+    </contour>
+    <contour>
+      <point x="340" y="1482" type="line"/>
+      <point x="565" y="1285" type="line"/>
+      <point x="522" y="1278" type="line"/>
+      <point x="292" y="1458" type="line"/>
+    </contour>
+  </outline>
+</glyph>

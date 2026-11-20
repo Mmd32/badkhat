@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot.smcp" format="2">
+  <advance width="848"/>
+  <anchor x="218" y="1206" name="Anchor-0"/>
+  <anchor x="503" y="-19" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="836" y="68" type="line"/>
+      <point x="832" y="25" type="line"/>
+      <point x="184" y="-37" type="line"/>
+      <point x="204" y="22" type="line"/>
+    </contour>
+    <contour>
+      <point x="247" y="1040" type="line"/>
+      <point x="211" y="-31" type="line"/>
+      <point x="159" y="-40" type="line"/>
+      <point x="192" y="1041" type="line"/>
+    </contour>
+    <contour>
+      <point x="470" y="615" type="qcurve"/>
+      <point x="477" y="633"/>
+      <point x="518" y="669"/>
+      <point x="543" y="662" type="qcurve"/>
+      <point x="559" y="655"/>
+      <point x="585" y="615"/>
+      <point x="590" y="605" type="qcurve"/>
+      <point x="589" y="582"/>
+      <point x="549" y="544"/>
+      <point x="527" y="554" type="qcurve"/>
+      <point x="487" y="560"/>
+      <point x="460" y="590"/>
+    </contour>
+  </outline>
+</glyph>

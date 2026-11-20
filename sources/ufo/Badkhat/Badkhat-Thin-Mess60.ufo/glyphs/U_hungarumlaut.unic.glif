@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhungarumlaut.unic" format="2">
+  <advance width="1337"/>
+  <anchor x="706" y="1514" name="Anchor-0"/>
+  <anchor x="666" y="-3" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1095" y="280" type="line"/>
+      <point x="1124" y="1337" type="line"/>
+      <point x="1182" y="1338" type="line"/>
+      <point x="1126" y="-8" type="line"/>
+      <point x="1082" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="1109" y="419" type="qcurve"/>
+      <point x="1129" y="363" type="line"/>
+      <point x="1093" y="242"/>
+      <point x="944" y="74"/>
+      <point x="736" y="-24"/>
+      <point x="621" y="-17" type="qcurve"/>
+      <point x="485" y="6"/>
+      <point x="298" y="93"/>
+      <point x="182" y="292"/>
+      <point x="174" y="458" type="qcurve"/>
+      <point x="221" y="1364" type="line"/>
+      <point x="267" y="1356" type="line"/>
+      <point x="217" y="453" type="line"/>
+      <point x="230" y="305"/>
+      <point x="341" y="124"/>
+      <point x="511" y="51"/>
+      <point x="626" y="38" type="qcurve"/>
+      <point x="764" y="27"/>
+      <point x="970" y="145"/>
+      <point x="1083" y="319"/>
+    </contour>
+    <contour>
+      <point x="770" y="1453" type="line"/>
+      <point x="1012" y="1757" type="line"/>
+      <point x="1085" y="1774" type="line"/>
+      <point x="846" y="1463" type="line"/>
+    </contour>
+    <contour>
+      <point x="524" y="1490" type="line"/>
+      <point x="776" y="1735" type="line"/>
+      <point x="845" y="1731" type="line"/>
+      <point x="582" y="1478" type="line"/>
+    </contour>
+  </outline>
+</glyph>

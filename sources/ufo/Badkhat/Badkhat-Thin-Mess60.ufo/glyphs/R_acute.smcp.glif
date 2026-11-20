@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Racute.smcp" format="2">
+  <advance width="1067"/>
+  <anchor x="552" y="1225" name="Anchor-0"/>
+  <anchor x="478" y="44" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="198" y="1095" type="line"/>
+      <point x="552" y="1077" type="line"/>
+      <point x="755" y="1083"/>
+      <point x="904" y="891"/>
+      <point x="908" y="734" type="qcurve"/>
+      <point x="895" y="667"/>
+      <point x="822" y="546"/>
+      <point x="715" y="488"/>
+      <point x="655" y="488" type="qcurve"/>
+      <point x="637" y="483" type="line"/>
+      <point x="156" y="472" type="line"/>
+      <point x="164" y="525" type="line"/>
+      <point x="573" y="530" type="line"/>
+      <point x="660" y="517"/>
+      <point x="763" y="572"/>
+      <point x="840" y="689"/>
+      <point x="845" y="748" type="qcurve"/>
+      <point x="838" y="868"/>
+      <point x="729" y="1025"/>
+      <point x="547" y="1033" type="qcurve"/>
+      <point x="228" y="1030" type="line"/>
+      <point x="217" y="27" type="line"/>
+      <point x="161" y="27" type="line"/>
+    </contour>
+    <contour>
+      <point x="857" y="-15" type="line"/>
+      <point x="609" y="501" type="line"/>
+      <point x="660" y="497" type="line"/>
+      <point x="916" y="-21" type="line"/>
+      <point x="914" y="-30" type="line"/>
+    </contour>
+    <contour>
+      <point x="515" y="1175" type="line"/>
+      <point x="626" y="1517" type="line"/>
+      <point x="695" y="1528" type="line"/>
+      <point x="583" y="1191" type="line"/>
+    </contour>
+  </outline>
+</glyph>

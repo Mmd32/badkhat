@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Icircumflex.smcp" format="2">
+  <advance width="428"/>
+  <anchor x="186" y="1166" name="Anchor-0"/>
+  <anchor x="192" y="13" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="261" y="1028" type="line"/>
+      <point x="207" y="10" type="line"/>
+      <point x="152" y="15" type="line"/>
+      <point x="229" y="1030" type="line"/>
+    </contour>
+    <contour>
+      <point x="198" y="1478" type="line"/>
+      <point x="450" y="1210" type="line"/>
+      <point x="450" y="1201" type="line"/>
+      <point x="376" y="1184" type="line"/>
+      <point x="156" y="1386" type="line"/>
+      <point x="39" y="1201" type="line"/>
+      <point x="-19" y="1201" type="line"/>
+      <point x="-19" y="1214" type="line"/>
+      <point x="165" y="1463" type="line"/>
+    </contour>
+  </outline>
+</glyph>

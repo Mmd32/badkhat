@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emacron" format="2">
+  <advance width="1066"/>
+  <unicode hex="0112"/>
+  <anchor x="596" y="1453" name="Anchor-0"/>
+  <anchor x="607" y="99" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="978" y="310" type="line"/>
+      <point x="1008" y="6" type="line"/>
+      <point x="313" y="-21" type="line"/>
+      <point x="336" y="264" type="line"/>
+    </contour>
+    <contour>
+      <point x="434" y="1298" type="line"/>
+      <point x="406" y="56" type="line"/>
+      <point x="79" y="2" type="line"/>
+      <point x="133" y="1233" type="line"/>
+    </contour>
+    <contour>
+      <point x="942" y="927" type="line"/>
+      <point x="971" y="659" type="line"/>
+      <point x="270" y="524" type="line"/>
+      <point x="233" y="722" type="line"/>
+    </contour>
+    <contour>
+      <point x="1106" y="1433" type="line"/>
+      <point x="1039" y="1142" type="line"/>
+      <point x="293" y="964" type="line"/>
+      <point x="281" y="1301" type="line"/>
+    </contour>
+    <contour>
+      <point x="840" y="1660" type="line"/>
+      <point x="878" y="1542" type="line"/>
+      <point x="174" y="1397" type="line"/>
+      <point x="261" y="1507" type="line"/>
+    </contour>
+  </outline>
+</glyph>

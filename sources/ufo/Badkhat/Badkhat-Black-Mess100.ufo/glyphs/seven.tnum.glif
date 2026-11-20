@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.tnum" format="2">
+  <advance width="1508"/>
+  <outline>
+    <contour>
+      <point x="1313" y="1082" type="line"/>
+      <point x="1260" y="953" type="line"/>
+      <point x="584" y="-373" type="line"/>
+      <point x="248" y="-398" type="line"/>
+      <point x="951" y="859" type="line"/>
+      <point x="362" y="858" type="line"/>
+      <point x="359" y="1166" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Igrave.smcp" format="2">
+  <advance width="508"/>
+  <anchor x="214" y="1226" name="Anchor-0"/>
+  <anchor x="230" y="10" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="406" y="1065" type="line"/>
+      <point x="395" y="15" type="line"/>
+      <point x="105" y="-12" type="line"/>
+      <point x="99" y="1089" type="line"/>
+    </contour>
+    <contour>
+      <point x="224" y="1439" type="line"/>
+      <point x="386" y="1141" type="line"/>
+      <point x="140" y="1157" type="line"/>
+      <point x="-113" y="1456" type="line"/>
+    </contour>
+  </outline>
+</glyph>

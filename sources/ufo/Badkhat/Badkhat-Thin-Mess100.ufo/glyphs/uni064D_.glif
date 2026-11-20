@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni064D" format="2">
+  <unicode hex="064D"/>
+  <anchor x="256" y="-183" name="_Anchor-2"/>
+  <anchor x="284" y="-573" name="Anchor-7"/>
+  <anchor x="256" y="-183" name="_Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="66" y="-582" type="line"/>
+      <point x="487" y="-429" type="line"/>
+      <point x="490" y="-391" type="line"/>
+      <point x="63" y="-544" type="line"/>
+    </contour>
+    <contour>
+      <point x="86" y="-390" type="line"/>
+      <point x="485" y="-227" type="line"/>
+      <point x="492" y="-182" type="line"/>
+      <point x="84" y="-350" type="line"/>
+    </contour>
+  </outline>
+</glyph>

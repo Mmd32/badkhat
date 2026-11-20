@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecaron" format="2">
+  <advance width="1084"/>
+  <unicode hex="011A"/>
+  <anchor x="629" y="1516" name="Anchor-0"/>
+  <anchor x="522" y="4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="997" y="56" type="line"/>
+      <point x="997" y="6" type="line"/>
+      <point x="196" y="23" type="line"/>
+      <point x="210" y="69" type="line"/>
+    </contour>
+    <contour>
+      <point x="248" y="1381" type="line"/>
+      <point x="232" y="19" type="line"/>
+      <point x="176" y="25" type="line"/>
+      <point x="215" y="1379" type="line"/>
+    </contour>
+    <contour>
+      <point x="939" y="701" type="line"/>
+      <point x="927" y="658" type="line"/>
+      <point x="227" y="676" type="line"/>
+      <point x="225" y="718" type="line"/>
+    </contour>
+    <contour>
+      <point x="1068" y="1338" type="line"/>
+      <point x="1073" y="1294" type="line"/>
+      <point x="219" y="1329" type="line"/>
+      <point x="227" y="1379" type="line"/>
+    </contour>
+    <contour>
+      <point x="457" y="1687" type="line"/>
+      <point x="629" y="1516" type="line"/>
+      <point x="798" y="1674" type="line"/>
+      <point x="835" y="1681" type="line"/>
+      <point x="834" y="1670" type="line"/>
+      <point x="653" y="1472" type="line"/>
+      <point x="579" y="1467" type="line"/>
+      <point x="396" y="1679" type="line"/>
+      <point x="401" y="1688" type="line"/>
+    </contour>
+  </outline>
+</glyph>

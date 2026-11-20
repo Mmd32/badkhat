@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni220E" format="2">
+  <advance width="896"/>
+  <unicode hex="220E"/>
+  <outline>
+    <contour>
+      <point x="313" y="-31" type="line"/>
+      <point x="722" y="49" type="line"/>
+      <point x="659" y="667" type="line"/>
+      <point x="267" y="598" type="line"/>
+    </contour>
+  </outline>
+</glyph>

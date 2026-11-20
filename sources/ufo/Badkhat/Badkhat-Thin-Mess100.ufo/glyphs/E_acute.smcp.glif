@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eacute.smcp" format="2">
+  <advance width="932"/>
+  <anchor x="493" y="1243" name="Anchor-0"/>
+  <anchor x="484" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="866" y="48" type="line"/>
+      <point x="862" y="-2" type="line"/>
+      <point x="171" y="-2" type="line"/>
+      <point x="169" y="47" type="line"/>
+    </contour>
+    <contour>
+      <point x="204" y="1086" type="line"/>
+      <point x="198" y="-3" type="line"/>
+      <point x="151" y="-2" type="line"/>
+      <point x="155" y="1084" type="line"/>
+    </contour>
+    <contour>
+      <point x="788" y="579" type="line"/>
+      <point x="793" y="532" type="line"/>
+      <point x="191" y="543" type="line"/>
+      <point x="193" y="597" type="line"/>
+    </contour>
+    <contour>
+      <point x="862" y="1080" type="line"/>
+      <point x="860" y="1029" type="line"/>
+      <point x="177" y="1035" type="line"/>
+      <point x="175" y="1085" type="line"/>
+    </contour>
+    <contour>
+      <point x="464" y="1214" type="line"/>
+      <point x="639" y="1462" type="line"/>
+      <point x="701" y="1462" type="line"/>
+      <point x="519" y="1214" type="line"/>
+    </contour>
+  </outline>
+</glyph>

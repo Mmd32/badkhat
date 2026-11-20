@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ncommaaccent.unic" format="2">
+  <advance width="1337"/>
+  <anchor x="680" y="1521" name="Anchor-0"/>
+  <anchor x="654" y="17" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="232" y="883" type="qcurve"/>
+      <point x="209" y="933" type="line"/>
+      <point x="229" y="1013"/>
+      <point x="314" y="1164"/>
+      <point x="452" y="1295"/>
+      <point x="644" y="1369"/>
+      <point x="741" y="1374" type="qcurve"/>
+      <point x="862" y="1374"/>
+      <point x="1059" y="1269"/>
+      <point x="1144" y="1059"/>
+      <point x="1152" y="886" type="qcurve"/>
+      <point x="1137" y="-13" type="line"/>
+      <point x="1084" y="-8" type="line"/>
+      <point x="1097" y="884" type="line"/>
+      <point x="1087" y="1050"/>
+      <point x="1002" y="1233"/>
+      <point x="835" y="1324"/>
+      <point x="739" y="1324" type="qcurve"/>
+      <point x="625" y="1321"/>
+      <point x="423" y="1218"/>
+      <point x="307" y="1073"/>
+      <point x="237" y="933"/>
+    </contour>
+    <contour>
+      <point x="248" y="1073" type="line"/>
+      <point x="239" y="11" type="line"/>
+      <point x="194" y="12" type="line"/>
+      <point x="196" y="1348" type="line"/>
+      <point x="246" y="1343" type="line"/>
+    </contour>
+    <contour>
+      <point x="705" y="-79" type="line"/>
+      <point x="702" y="-149" type="line"/>
+      <point x="697" y="-224"/>
+      <point x="646" y="-329"/>
+      <point x="606" y="-370" type="qcurve"/>
+      <point x="575" y="-338" type="line"/>
+      <point x="608" y="-293"/>
+      <point x="647" y="-212"/>
+      <point x="653" y="-147" type="qcurve"/>
+      <point x="655" y="-76" type="line"/>
+    </contour>
+  </outline>
+</glyph>

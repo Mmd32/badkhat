@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eacute" format="2">
+  <advance width="1084"/>
+  <unicode hex="00C9"/>
+  <anchor x="589" y="1548" name="Anchor-0"/>
+  <anchor x="612" y="12" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1035" y="22" type="line"/>
+      <point x="1013" y="-14" type="line"/>
+      <point x="196" y="-14" type="line"/>
+      <point x="184" y="54" type="line"/>
+    </contour>
+    <contour>
+      <point x="235" y="1378" type="line"/>
+      <point x="229" y="-10" type="line"/>
+      <point x="176" y="-13" type="line"/>
+      <point x="184" y="1362" type="line"/>
+    </contour>
+    <contour>
+      <point x="918" y="747" type="line"/>
+      <point x="925" y="681" type="line"/>
+      <point x="211" y="695" type="line"/>
+      <point x="217" y="735" type="line"/>
+    </contour>
+    <contour>
+      <point x="1062" y="1326" type="line"/>
+      <point x="1066" y="1260" type="line"/>
+      <point x="195" y="1319" type="line"/>
+      <point x="202" y="1367" type="line"/>
+    </contour>
+    <contour>
+      <point x="612" y="1481" type="line"/>
+      <point x="750" y="1737" type="line"/>
+      <point x="810" y="1763" type="line"/>
+      <point x="680" y="1505" type="line"/>
+    </contour>
+  </outline>
+</glyph>

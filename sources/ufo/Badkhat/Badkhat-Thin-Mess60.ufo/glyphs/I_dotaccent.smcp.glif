@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent.smcp" format="2">
+  <advance width="428"/>
+  <anchor x="247" y="1188" name="Anchor-0"/>
+  <anchor x="252" y="-10" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="268" y="1059" type="line"/>
+      <point x="259" y="-12" type="line"/>
+      <point x="209" y="-20" type="line"/>
+      <point x="205" y="1058" type="line"/>
+    </contour>
+    <contour>
+      <point x="183" y="1302" type="qcurve"/>
+      <point x="190" y="1327"/>
+      <point x="227" y="1345"/>
+      <point x="256" y="1338" type="qcurve"/>
+      <point x="276" y="1333"/>
+      <point x="304" y="1289"/>
+      <point x="291" y="1264" type="qcurve"/>
+      <point x="286" y="1243"/>
+      <point x="240" y="1224"/>
+      <point x="217" y="1235" type="qcurve"/>
+      <point x="194" y="1242"/>
+      <point x="169" y="1279"/>
+    </contour>
+  </outline>
+</glyph>

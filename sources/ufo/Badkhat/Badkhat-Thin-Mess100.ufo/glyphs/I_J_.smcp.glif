@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="IJ.smcp" format="2">
+  <advance width="1327"/>
+  <outline>
+    <contour>
+      <point x="244" y="1079" type="line"/>
+      <point x="227" y="-9" type="line"/>
+      <point x="179" y="-7" type="line"/>
+      <point x="198" y="1079" type="line"/>
+    </contour>
+    <contour>
+      <point x="1119" y="319" type="qcurve"/>
+      <point x="1119" y="1087" type="line"/>
+      <point x="1167" y="1088" type="line"/>
+      <point x="1169" y="320" type="line"/>
+      <point x="1161" y="222"/>
+      <point x="1064" y="66"/>
+      <point x="927" y="-14"/>
+      <point x="839" y="-21" type="qcurve"/>
+      <point x="734" y="-27"/>
+      <point x="585" y="41"/>
+      <point x="494" y="191"/>
+      <point x="497" y="296" type="qcurve"/>
+      <point x="546" y="296" type="line"/>
+      <point x="547" y="167"/>
+      <point x="695" y="29"/>
+      <point x="842" y="33" type="qcurve"/>
+      <point x="950" y="33"/>
+      <point x="1110" y="190"/>
+    </contour>
+  </outline>
+</glyph>

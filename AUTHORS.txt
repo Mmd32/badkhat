@@ -1,0 +1,6 @@
+Badkhat Project Authors
+=======================
+Mohamadreza (https://github.com/Mmd32): Badkhat, the "bad handwriting" derivative.
+
+Dastkhat Project Authors: Dastyar (https://dastyar.io), https://github.com/dastyar-io/dastkhat-font
+Vazirmatn Project Authors: Saber Rastikerdar, https://github.com/rastikerdar/vazirmatn

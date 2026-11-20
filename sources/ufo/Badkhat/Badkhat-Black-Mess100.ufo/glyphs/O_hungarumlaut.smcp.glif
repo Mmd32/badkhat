@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohungarumlaut.smcp" format="2">
+  <advance width="1131"/>
+  <anchor x="496" y="1187" name="Anchor-0"/>
+  <anchor x="614" y="-30" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1097" y="555" type="qcurve"/>
+      <point x="1093" y="516" type="line"/>
+      <point x="1096" y="401"/>
+      <point x="998" y="129"/>
+      <point x="771" y="-16"/>
+      <point x="576" y="-39" type="qcurve"/>
+      <point x="366" y="-89"/>
+      <point x="180" y="101"/>
+      <point x="97" y="286"/>
+      <point x="-7" y="473" type="qcurve"/>
+      <point x="-22" y="501" type="line"/>
+      <point x="30" y="646"/>
+      <point x="235" y="795"/>
+      <point x="379" y="970"/>
+      <point x="509" y="996" type="qcurve"/>
+      <point x="723" y="1056"/>
+      <point x="938" y="954"/>
+      <point x="1183" y="701"/>
+    </contour>
+    <contour>
+      <point x="654" y="560" type="qcurve"/>
+      <point x="649" y="584" type="line"/>
+      <point x="656" y="621"/>
+      <point x="642" y="747"/>
+      <point x="535" y="849"/>
+      <point x="468" y="874" type="qcurve"/>
+      <point x="382" y="843"/>
+      <point x="365" y="759"/>
+      <point x="317" y="574"/>
+      <point x="314" y="511" type="qcurve"/>
+      <point x="317" y="489" type="line"/>
+      <point x="355" y="403"/>
+      <point x="465" y="286"/>
+      <point x="562" y="296"/>
+      <point x="627" y="306" type="qcurve"/>
+      <point x="763" y="276"/>
+      <point x="766" y="437"/>
+    </contour>
+    <contour>
+      <point x="556" y="1099" type="line"/>
+      <point x="675" y="1306" type="line"/>
+      <point x="1011" y="1358" type="line"/>
+      <point x="730" y="1130" type="line"/>
+    </contour>
+    <contour>
+      <point x="274" y="1046" type="line"/>
+      <point x="286" y="1366" type="line"/>
+      <point x="513" y="1486" type="line"/>
+      <point x="476" y="1157" type="line"/>
+    </contour>
+  </outline>
+</glyph>

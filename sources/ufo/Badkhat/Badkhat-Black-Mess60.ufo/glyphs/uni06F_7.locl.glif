@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06F7.locl" format="2">
+  <advance width="1262"/>
+  <outline>
+    <contour>
+      <point x="1217" y="262" type="line"/>
+      <point x="445" y="266" type="line"/>
+      <point x="489" y="407"/>
+      <point x="672" y="663"/>
+      <point x="863" y="820"/>
+      <point x="1053" y="1037"/>
+      <point x="1239" y="1124" type="qcurve"/>
+      <point x="943" y="1343" type="line"/>
+      <point x="838" y="1202"/>
+      <point x="559" y="881"/>
+      <point x="241" y="569"/>
+      <point x="55" y="207"/>
+      <point x="6" y="13" type="qcurve"/>
+      <point x="1249" y="-34" type="line"/>
+    </contour>
+  </outline>
+</glyph>

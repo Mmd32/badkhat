@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EBC" format="2">
+  <advance width="1084"/>
+  <anchor x="567" y="1537" name="Anchor-0"/>
+  <anchor x="576" y="2" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1024" y="48" type="line"/>
+      <point x="1029" y="-2" type="line"/>
+      <point x="191" y="-16" type="line"/>
+      <point x="194" y="38" type="line"/>
+    </contour>
+    <contour>
+      <point x="243" y="1360" type="line"/>
+      <point x="215" y="-15" type="line"/>
+      <point x="176" y="-16" type="line"/>
+      <point x="196" y="1365" type="line"/>
+    </contour>
+    <contour>
+      <point x="935" y="753" type="line"/>
+      <point x="938" y="699" type="line"/>
+      <point x="196" y="661" type="line"/>
+      <point x="200" y="713" type="line"/>
+    </contour>
+    <contour>
+      <point x="1025" y="1356" type="line"/>
+      <point x="1029" y="1306" type="line"/>
+      <point x="212" y="1313" type="line"/>
+      <point x="213" y="1363" type="line"/>
+    </contour>
+    <contour>
+      <point x="828" y="1691" type="qcurve"/>
+      <point x="882" y="1696" type="line"/>
+      <point x="883" y="1640"/>
+      <point x="839" y="1560"/>
+      <point x="764" y="1521"/>
+      <point x="715" y="1524" type="qcurve"/>
+      <point x="661" y="1531"/>
+      <point x="594" y="1579"/>
+      <point x="543" y="1626"/>
+      <point x="487" y="1655"/>
+      <point x="450" y="1652" type="qcurve"/>
+      <point x="406" y="1648"/>
+      <point x="341" y="1587"/>
+      <point x="343" y="1527" type="qcurve"/>
+      <point x="289" y="1520" type="line"/>
+      <point x="291" y="1575"/>
+      <point x="334" y="1649"/>
+      <point x="407" y="1691"/>
+      <point x="448" y="1697" type="qcurve"/>
+      <point x="490" y="1703"/>
+      <point x="558" y="1678"/>
+      <point x="619" y="1632"/>
+      <point x="676" y="1586"/>
+      <point x="715" y="1577" type="qcurve"/>
+      <point x="763" y="1569"/>
+      <point x="829" y="1630"/>
+    </contour>
+  </outline>
+</glyph>

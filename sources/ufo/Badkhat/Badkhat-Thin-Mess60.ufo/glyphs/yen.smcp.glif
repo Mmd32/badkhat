@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yen.smcp" format="2">
+  <advance width="867"/>
+  <outline>
+    <contour>
+      <point x="811" y="469" type="line"/>
+      <point x="813" y="423" type="line"/>
+      <point x="81" y="426" type="line"/>
+      <point x="88" y="471" type="line"/>
+    </contour>
+    <contour>
+      <point x="800" y="337" type="line"/>
+      <point x="791" y="281" type="line"/>
+      <point x="79" y="279" type="line"/>
+      <point x="83" y="336" type="line"/>
+    </contour>
+    <contour>
+      <point x="455" y="459" type="line"/>
+      <point x="759" y="1107" type="line"/>
+      <point x="794" y="1119" type="line"/>
+      <point x="452" y="394" type="line"/>
+      <point x="405" y="397" type="line"/>
+    </contour>
+    <contour>
+      <point x="23" y="1044" type="line"/>
+      <point x="423" y="459" type="line"/>
+      <point x="447" y="393" type="line"/>
+      <point x="401" y="396" type="line"/>
+      <point x="-41" y="1039" type="line"/>
+    </contour>
+    <contour>
+      <point x="497" y="408" type="line"/>
+      <point x="374" y="-46" type="line"/>
+      <point x="326" y="-5" type="line"/>
+      <point x="425" y="416" type="line"/>
+    </contour>
+  </outline>
+</glyph>

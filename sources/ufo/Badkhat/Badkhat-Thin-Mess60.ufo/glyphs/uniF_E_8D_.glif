@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE8D" format="2">
+  <advance width="432"/>
+  <unicode hex="FE8D"/>
+  <anchor x="158" y="-223" name="Anchor-2"/>
+  <anchor x="266" y="1593" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="263" y="1403" type="line"/>
+      <point x="218" y="1406" type="line"/>
+      <point x="183" y="61" type="line"/>
+      <point x="240" y="54" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Egrave.smcp" format="2">
+  <advance width="912"/>
+  <anchor x="466" y="1251" name="Anchor-0"/>
+  <anchor x="485" y="23" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="909" y="246" type="line"/>
+      <point x="858" y="12" type="line"/>
+      <point x="274" y="-20" type="line"/>
+      <point x="296" y="255" type="line"/>
+    </contour>
+    <contour>
+      <point x="403" y="1124" type="line"/>
+      <point x="373" y="4" type="line"/>
+      <point x="86" y="-23" type="line"/>
+      <point x="66" y="1086" type="line"/>
+    </contour>
+    <contour>
+      <point x="800" y="711" type="line"/>
+      <point x="809" y="426" type="line"/>
+      <point x="249" y="460" type="line"/>
+      <point x="286" y="664" type="line"/>
+    </contour>
+    <contour>
+      <point x="948" y="1102" type="line"/>
+      <point x="889" y="849" type="line"/>
+      <point x="281" y="827" type="line"/>
+      <point x="271" y="1110" type="line"/>
+    </contour>
+    <contour>
+      <point x="490" y="1453" type="line"/>
+      <point x="644" y="1175" type="line"/>
+      <point x="401" y="1190" type="line"/>
+      <point x="202" y="1460" type="line"/>
+    </contour>
+  </outline>
+</glyph>

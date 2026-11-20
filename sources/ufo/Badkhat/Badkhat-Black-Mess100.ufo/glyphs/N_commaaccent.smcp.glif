@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ncommaaccent.smcp" format="2">
+  <advance width="1145"/>
+  <anchor x="604" y="1261" name="Anchor-0"/>
+  <anchor x="574" y="63" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1110" y="995" type="line"/>
+      <point x="1038" y="-33" type="line"/>
+      <point x="699" y="-69" type="line"/>
+      <point x="516" y="634" type="line"/>
+      <point x="399" y="99" type="line"/>
+      <point x="36" y="48" type="line"/>
+      <point x="143" y="1010" type="line"/>
+      <point x="537" y="1120" type="line"/>
+      <point x="686" y="464" type="line"/>
+      <point x="733" y="992" type="line"/>
+    </contour>
+    <contour>
+      <point x="683" y="-297" type="line"/>
+      <point x="685" y="-424" type="line"/>
+      <point x="694" y="-450"/>
+      <point x="483" y="-402"/>
+      <point x="441" y="-443" type="qcurve"/>
+      <point x="367" y="-287" type="line"/>
+      <point x="439" y="-265"/>
+      <point x="481" y="-233"/>
+      <point x="607" y="-233" type="qcurve"/>
+      <point x="611" y="-218" type="line"/>
+    </contour>
+  </outline>
+</glyph>

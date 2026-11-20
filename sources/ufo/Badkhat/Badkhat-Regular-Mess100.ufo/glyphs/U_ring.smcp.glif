@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uring.smcp" format="2">
+  <advance width="1069"/>
+  <anchor x="495" y="1251" name="Anchor-0"/>
+  <anchor x="527" y="-64" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="800" y="1122" type="line"/>
+      <point x="987" y="1090" type="line"/>
+      <point x="979" y="369" type="line"/>
+      <point x="939" y="262"/>
+      <point x="817" y="71"/>
+      <point x="622" y="-64"/>
+      <point x="525" y="-82" type="qcurve"/>
+      <point x="387" y="-95"/>
+      <point x="204" y="18"/>
+      <point x="109" y="204"/>
+      <point x="112" y="332" type="qcurve"/>
+      <point x="108" y="1050" type="line"/>
+      <point x="248" y="1061" type="line"/>
+      <point x="290" y="350" type="line"/>
+      <point x="319" y="265"/>
+      <point x="373" y="150"/>
+      <point x="467" y="73"/>
+      <point x="554" y="81" type="qcurve"/>
+      <point x="668" y="75"/>
+      <point x="769" y="226"/>
+      <point x="791" y="355" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="298" y="1324" type="qcurve"/>
+      <point x="263" y="1407"/>
+      <point x="344" y="1542"/>
+      <point x="426" y="1585" type="qcurve"/>
+      <point x="503" y="1594"/>
+      <point x="646" y="1520"/>
+      <point x="656" y="1434" type="qcurve"/>
+      <point x="675" y="1351"/>
+      <point x="593" y="1205"/>
+      <point x="515" y="1182" type="qcurve"/>
+      <point x="437" y="1175"/>
+      <point x="331" y="1247"/>
+    </contour>
+    <contour>
+      <point x="360" y="1366" type="qcurve"/>
+      <point x="371" y="1331"/>
+      <point x="448" y="1279"/>
+      <point x="493" y="1267" type="qcurve"/>
+      <point x="547" y="1244"/>
+      <point x="628" y="1327"/>
+      <point x="632" y="1382" type="qcurve"/>
+      <point x="628" y="1424"/>
+      <point x="561" y="1488"/>
+      <point x="509" y="1507" type="qcurve"/>
+      <point x="449" y="1521"/>
+      <point x="363" y="1417"/>
+    </contour>
+  </outline>
+</glyph>

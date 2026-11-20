@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greaterequal" format="2">
+  <advance width="979"/>
+  <unicode hex="2265"/>
+  <outline>
+    <contour>
+      <point x="845" y="698" type="line"/>
+      <point x="131" y="1033" type="line"/>
+      <point x="131" y="1094" type="line"/>
+      <point x="884" y="737" type="line"/>
+      <point x="878" y="699" type="line"/>
+    </contour>
+    <contour>
+      <point x="105" y="390" type="line"/>
+      <point x="852" y="731" type="line"/>
+      <point x="883" y="731" type="line"/>
+      <point x="878" y="692" type="line"/>
+      <point x="102" y="338" type="line"/>
+    </contour>
+    <contour>
+      <point x="852" y="59" type="line"/>
+      <point x="849" y="6" type="line"/>
+      <point x="83" y="17" type="line"/>
+      <point x="87" y="65" type="line"/>
+    </contour>
+  </outline>
+</glyph>

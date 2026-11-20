@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.smcp" format="2">
+  <advance width="967"/>
+  <outline>
+    <contour>
+      <point x="905" y="1033" type="line"/>
+      <point x="882" y="953" type="line"/>
+      <point x="356" y="24" type="line"/>
+      <point x="185" y="7" type="line"/>
+      <point x="727" y="903" type="line"/>
+      <point x="35" y="866" type="line"/>
+      <point x="68" y="1017" type="line"/>
+    </contour>
+  </outline>
+</glyph>

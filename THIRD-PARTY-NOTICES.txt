@@ -1,0 +1,20 @@
+THIRD-PARTY NOTICES - Badkhat
+=============================
+
+0. Dastkhat
+   Copyright 2026 The Dastkhat Project Authors (https://github.com/dastyar-io/dastkhat-font), published by Dastyar.
+   Badkhat is derived from Dastkhat v1.210 (SIL OFL 1.1). OFL.txt declares no Reserved Font Name.
+
+1. Vazirmatn
+   Copyright 2015 The Vazirmatn Project Authors
+   (https://github.com/rastikerdar/vazirmatn), designed by Saber Rastikerdar.
+   Dastkhat (and so Badkhat) is derived from Vazirmatn v33.003. Vazirmatn is licensed under the SIL Open Font License 1.1
+   (https://openfontlicense.org), and Badkhat, as its derivative, is
+   distributed under the same license (see OFL.txt).
+
+2. Roboto
+   The Latin glyphs inherited through Vazirmatn derive from Roboto,
+   Copyright Google LLC, licensed under the Apache License, Version 2.0.
+   You may obtain a copy of that license at
+   https://www.apache.org/licenses/LICENSE-2.0
+   Roboto is provided "AS IS", without warranties or conditions of any kind.

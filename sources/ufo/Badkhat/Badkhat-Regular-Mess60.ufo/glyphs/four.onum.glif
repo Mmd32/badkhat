@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.onum" format="2">
+  <advance width="1145"/>
+  <outline>
+    <contour>
+      <point x="1105" y="137" type="line"/>
+      <point x="1123" y="-17" type="line"/>
+      <point x="61" y="12" type="line"/>
+      <point x="62" y="98" type="line"/>
+      <point x="778" y="1097" type="line"/>
+      <point x="906" y="1094" type="line"/>
+      <point x="707" y="863" type="line"/>
+      <point x="249" y="151" type="line"/>
+    </contour>
+    <contour>
+      <point x="963" y="1100" type="line"/>
+      <point x="934" y="-344" type="line"/>
+      <point x="743" y="-328" type="line"/>
+      <point x="784" y="1103" type="line"/>
+    </contour>
+  </outline>
+</glyph>

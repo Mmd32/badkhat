@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400">
+      <map input="100" output="100"/>
+      <map input="200" output="250"/>
+      <map input="300" output="325"/>
+      <map input="400" output="400"/>
+      <map input="500" output="583.69"/>
+      <map input="600" output="661.23"/>
+      <map input="700" output="738.78"/>
+      <map input="800" output="819.37"/>
+      <map input="900" output="900"/>
+    </axis>
+    <axis tag="MESS" name="Messiness" minimum="0" maximum="100" default="60">
+      <labelname xml:lang="en">Messiness</labelname>
+      <labelname xml:lang="fa">شلختگی</labelname>
+      <map input="0" output="0"/>
+      <map input="60" output="60"/>
+      <map input="100" output="100"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="Badkhat-Thin-Mess0.ufo" name="Thin-Mess0" familyname="Badkhat" stylename="Thin-Mess0">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Messiness" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Thin-Mess60.ufo" name="Thin-Mess60" familyname="Badkhat" stylename="Thin-Mess60">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Messiness" xvalue="60"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Thin-Mess100.ufo" name="Thin-Mess100" familyname="Badkhat" stylename="Thin-Mess100">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Messiness" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Regular-Mess0.ufo" name="Regular-Mess0" familyname="Badkhat" stylename="Regular-Mess0">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Messiness" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Regular-Mess60.ufo" name="Regular-Mess60" familyname="Badkhat" stylename="Regular-Mess60">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Messiness" xvalue="60"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Regular-Mess100.ufo" name="Regular-Mess100" familyname="Badkhat" stylename="Regular-Mess100">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Messiness" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Black-Mess0.ufo" name="Black-Mess0" familyname="Badkhat" stylename="Black-Mess0">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Messiness" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Black-Mess60.ufo" name="Black-Mess60" familyname="Badkhat" stylename="Black-Mess60">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Messiness" xvalue="60"/>
+      </location>
+    </source>
+    <source filename="Badkhat-Black-Mess100.ufo" name="Black-Mess100" familyname="Badkhat" stylename="Black-Mess100">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Messiness" xvalue="100"/>
+      </location>
+    </source>
+  </sources>
+</designspace>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth.smcp" format="2">
+  <advance width="1071"/>
+  <anchor x="444" y="1201" name="Anchor-0"/>
+  <anchor x="469" y="-48" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="457" y="-56" type="qcurve"/>
+      <point x="260" y="-19" type="line"/>
+      <point x="235" y="119" type="line"/>
+      <point x="446" y="92" type="line"/>
+      <point x="586" y="95"/>
+      <point x="745" y="198"/>
+      <point x="800" y="367"/>
+      <point x="797" y="483" type="qcurve"/>
+      <point x="803" y="567" type="line"/>
+      <point x="805" y="714"/>
+      <point x="738" y="881"/>
+      <point x="582" y="960"/>
+      <point x="445" y="942" type="qcurve"/>
+      <point x="133" y="925" type="line"/>
+      <point x="165" y="1018" type="line"/>
+      <point x="446" y="1072" type="line"/>
+      <point x="633" y="1118"/>
+      <point x="845" y="997"/>
+      <point x="940" y="693"/>
+      <point x="956" y="528" type="qcurve"/>
+      <point x="943" y="476" type="line"/>
+      <point x="936" y="306"/>
+      <point x="804" y="134"/>
+      <point x="576" y="-4"/>
+    </contour>
+    <contour>
+      <point x="239" y="1032" type="line"/>
+      <point x="333" y="-44" type="line"/>
+      <point x="181" y="20" type="line"/>
+      <point x="130" y="1047" type="line"/>
+    </contour>
+    <contour>
+      <point x="531" y="649" type="line"/>
+      <point x="543" y="490" type="line"/>
+      <point x="-62" y="477" type="line"/>
+      <point x="-62" y="618" type="line"/>
+    </contour>
+  </outline>
+</glyph>

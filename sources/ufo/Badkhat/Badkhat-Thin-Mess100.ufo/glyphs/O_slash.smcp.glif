@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash.smcp" format="2">
+  <advance width="1094"/>
+  <anchor x="549" y="1222" name="Anchor-0"/>
+  <anchor x="536" y="25" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="949" y="594" type="qcurve"/>
+      <point x="998" y="478" type="line"/>
+      <point x="976" y="352"/>
+      <point x="900" y="170"/>
+      <point x="641" y="-11"/>
+      <point x="494" y="-4" type="qcurve"/>
+      <point x="385" y="-67"/>
+      <point x="207" y="39"/>
+      <point x="157" y="292"/>
+      <point x="186" y="476" type="qcurve"/>
+      <point x="93" y="639" type="line"/>
+      <point x="100" y="767"/>
+      <point x="197" y="978"/>
+      <point x="456" y="1074"/>
+      <point x="555" y="1108" type="qcurve"/>
+      <point x="642" y="1059"/>
+      <point x="889" y="927"/>
+      <point x="1003" y="691"/>
+    </contour>
+    <contour>
+      <point x="957" y="468" type="qcurve"/>
+      <point x="893" y="579" type="line"/>
+      <point x="938" y="671"/>
+      <point x="841" y="882"/>
+      <point x="648" y="1017"/>
+      <point x="552" y="1070" type="qcurve"/>
+      <point x="434" y="1036"/>
+      <point x="210" y="972"/>
+      <point x="135" y="759"/>
+      <point x="146" y="646" type="qcurve"/>
+      <point x="230" y="482" type="line"/>
+      <point x="227" y="321"/>
+      <point x="251" y="87"/>
+      <point x="392" y="-1"/>
+      <point x="516" y="55" type="qcurve"/>
+      <point x="712" y="44"/>
+      <point x="951" y="309"/>
+    </contour>
+    <contour>
+      <point x="1013" y="1058" type="line"/>
+      <point x="128" y="-121" type="line"/>
+      <point x="76" y="-124" type="line"/>
+      <point x="972" y="1072" type="line"/>
+    </contour>
+  </outline>
+</glyph>

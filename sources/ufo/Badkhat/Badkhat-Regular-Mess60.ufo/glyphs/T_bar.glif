@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="1136"/>
+  <unicode hex="0166"/>
+  <anchor x="621" y="1478" name="Anchor-0"/>
+  <anchor x="521" y="-52" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="722" y="1343" type="line"/>
+      <point x="605" y="-58" type="line"/>
+      <point x="459" y="-21" type="line"/>
+      <point x="570" y="1391" type="line"/>
+    </contour>
+    <contour>
+      <point x="1196" y="1412" type="line"/>
+      <point x="1160" y="1249" type="line"/>
+      <point x="43" y="1225" type="line"/>
+      <point x="49" y="1370" type="line"/>
+    </contour>
+    <contour>
+      <point x="895" y="891" type="line"/>
+      <point x="905" y="764" type="line"/>
+      <point x="301" y="755" type="line"/>
+      <point x="353" y="922" type="line"/>
+    </contour>
+  </outline>
+</glyph>

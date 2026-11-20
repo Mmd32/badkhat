@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFEAD" format="2">
+  <advance width="792"/>
+  <unicode hex="FEAD"/>
+  <anchor x="401" y="-622" name="Anchor-2"/>
+  <anchor x="525" y="1109" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="77" y="-573" type="line"/>
+      <point x="225" y="-461"/>
+      <point x="491" y="-301"/>
+      <point x="738" y="5"/>
+      <point x="719" y="194" type="qcurve"/>
+      <point x="781" y="358"/>
+      <point x="672" y="668"/>
+      <point x="668" y="779" type="qcurve"/>
+      <point x="399" y="600" type="line"/>
+      <point x="371" y="502"/>
+      <point x="470" y="317"/>
+      <point x="460" y="232" type="qcurve"/>
+      <point x="448" y="13"/>
+      <point x="323" y="-201"/>
+      <point x="87" y="-271"/>
+      <point x="-64" y="-259" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

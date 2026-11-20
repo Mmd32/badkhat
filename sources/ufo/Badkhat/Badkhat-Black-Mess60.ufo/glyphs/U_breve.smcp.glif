@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ubreve.smcp" format="2">
+  <advance width="1096"/>
+  <anchor x="553" y="1235" name="Anchor-0"/>
+  <anchor x="543" y="33" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="708" y="1087" type="line"/>
+      <point x="1018" y="1059" type="line"/>
+      <point x="1038" y="353" type="line"/>
+      <point x="1001" y="240"/>
+      <point x="891" y="99"/>
+      <point x="702" y="23"/>
+      <point x="556" y="16" type="qcurve"/>
+      <point x="376" y="16"/>
+      <point x="138" y="98"/>
+      <point x="56" y="269"/>
+      <point x="77" y="403" type="qcurve"/>
+      <point x="74" y="1109" type="line"/>
+      <point x="458" y="1120" type="line"/>
+      <point x="374" y="372" type="line"/>
+      <point x="376" y="327"/>
+      <point x="409" y="274"/>
+      <point x="475" y="240"/>
+      <point x="532" y="235" type="qcurve"/>
+      <point x="622" y="234"/>
+      <point x="695" y="284"/>
+      <point x="668" y="350" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="665" y="1451" type="qcurve"/>
+      <point x="926" y="1451" type="line"/>
+      <point x="865" y="1318"/>
+      <point x="687" y="1183"/>
+      <point x="563" y="1179" type="qcurve"/>
+      <point x="421" y="1196"/>
+      <point x="219" y="1330"/>
+      <point x="229" y="1443" type="qcurve"/>
+      <point x="415" y="1442" type="line"/>
+      <point x="436" y="1396"/>
+      <point x="502" y="1344"/>
+      <point x="563" y="1338" type="qcurve"/>
+      <point x="619" y="1326"/>
+      <point x="671" y="1409"/>
+    </contour>
+  </outline>
+</glyph>

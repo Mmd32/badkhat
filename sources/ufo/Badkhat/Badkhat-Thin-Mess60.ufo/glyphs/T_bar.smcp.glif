@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar.smcp" format="2">
+  <advance width="978"/>
+  <anchor x="501" y="1213" name="Anchor-0"/>
+  <anchor x="482" y="-7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="530" y="1096" type="line"/>
+      <point x="500" y="-12" type="line"/>
+      <point x="455" y="-10" type="line"/>
+      <point x="490" y="1096" type="line"/>
+    </contour>
+    <contour>
+      <point x="963" y="1083" type="line"/>
+      <point x="958" y="1031" type="line"/>
+      <point x="51" y="1032" type="line"/>
+      <point x="59" y="1081" type="line"/>
+    </contour>
+    <contour>
+      <point x="728" y="676" type="line"/>
+      <point x="725" y="623" type="line"/>
+      <point x="209" y="638" type="line"/>
+      <point x="215" y="686" type="line"/>
+    </contour>
+  </outline>
+</glyph>

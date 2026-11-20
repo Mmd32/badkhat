@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zcaron.smcp" format="2">
+  <advance width="979"/>
+  <anchor x="519" y="1255" name="Anchor-0"/>
+  <anchor x="408" y="45" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="960" y="20" type="line"/>
+      <point x="958" y="-29" type="line"/>
+      <point x="136" y="-41" type="line"/>
+      <point x="146" y="19" type="line"/>
+    </contour>
+    <contour>
+      <point x="882" y="977" type="line"/>
+      <point x="149" y="-44" type="line"/>
+      <point x="114" y="-33" type="line"/>
+      <point x="130" y="16" type="line"/>
+      <point x="859" y="1021" type="line"/>
+      <point x="882" y="1019" type="line"/>
+    </contour>
+    <contour>
+      <point x="865" y="1022" type="line"/>
+      <point x="871" y="967" type="line"/>
+      <point x="93" y="993" type="line"/>
+      <point x="79" y="1057" type="line"/>
+    </contour>
+    <contour>
+      <point x="325" y="1440" type="line"/>
+      <point x="501" y="1264" type="line"/>
+      <point x="667" y="1403" type="line"/>
+      <point x="719" y="1406" type="line"/>
+      <point x="718" y="1396" type="line"/>
+      <point x="540" y="1217" type="line"/>
+      <point x="471" y="1224" type="line"/>
+      <point x="258" y="1445" type="line"/>
+      <point x="266" y="1459" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar.smcp" format="2">
+  <advance width="1273"/>
+  <anchor x="664" y="1281" name="Anchor-0"/>
+  <anchor x="521" y="57" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="961" y="708" type="line"/>
+      <point x="924" y="435" type="line"/>
+      <point x="254" y="387" type="line"/>
+      <point x="331" y="587" type="line"/>
+    </contour>
+    <contour>
+      <point x="520" y="1152" type="line"/>
+      <point x="332" y="72" type="line"/>
+      <point x="69" y="52" type="line"/>
+      <point x="164" y="1122" type="line"/>
+    </contour>
+    <contour>
+      <point x="1157" y="1125" type="line"/>
+      <point x="1120" y="-38" type="line"/>
+      <point x="774" y="-2" type="line"/>
+      <point x="899" y="1120" type="line"/>
+    </contour>
+    <contour>
+      <point x="1216" y="1019" type="line"/>
+      <point x="1192" y="869" type="line"/>
+      <point x="59" y="757" type="line"/>
+      <point x="66" y="973" type="line"/>
+    </contour>
+  </outline>
+</glyph>

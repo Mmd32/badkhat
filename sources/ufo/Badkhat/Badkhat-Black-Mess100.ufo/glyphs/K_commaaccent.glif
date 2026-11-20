@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kcommaaccent" format="2">
+  <advance width="1218"/>
+  <unicode hex="0136"/>
+  <anchor x="590" y="1521" name="Anchor-0"/>
+  <anchor x="644" y="47" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="451" y="1395" type="line"/>
+      <point x="406" y="-3" type="line"/>
+      <point x="36" y="5" type="line"/>
+      <point x="176" y="1303" type="line"/>
+    </contour>
+    <contour>
+      <point x="1238" y="1354" type="line"/>
+      <point x="632" y="765" type="line"/>
+      <point x="455" y="251" type="line"/>
+      <point x="294" y="636" type="line"/>
+      <point x="544" y="904" type="line"/>
+      <point x="868" y="1300" type="line"/>
+    </contour>
+    <contour>
+      <point x="814" y="-85" type="line"/>
+      <point x="410" y="644" type="line"/>
+      <point x="799" y="934" type="line"/>
+      <point x="1238" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="553" y="-146" type="line"/>
+      <point x="628" y="-99" type="line"/>
+      <point x="685" y="-157"/>
+      <point x="599" y="-332"/>
+      <point x="585" y="-372" type="qcurve"/>
+      <point x="392" y="-455" type="line"/>
+      <point x="446" y="-346"/>
+      <point x="512" y="-359"/>
+      <point x="443" y="-316" type="qcurve"/>
+      <point x="430" y="-250" type="line"/>
+    </contour>
+  </outline>
+</glyph>

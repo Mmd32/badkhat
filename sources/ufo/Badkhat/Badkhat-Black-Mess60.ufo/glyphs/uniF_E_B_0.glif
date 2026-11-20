@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFEB0" format="2">
+  <advance width="855"/>
+  <unicode hex="FEB0"/>
+  <anchor x="352" y="-631" name="Anchor-2"/>
+  <anchor x="470" y="1442" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="845" y="0" type="qcurve"/>
+      <point x="876" y="0" type="line"/>
+      <point x="876" y="310" type="line"/>
+      <point x="829" y="316" type="line"/>
+      <point x="752" y="338"/>
+      <point x="652" y="442"/>
+      <point x="638" y="522" type="qcurve"/>
+      <point x="681" y="810" type="line"/>
+      <point x="351" y="650" type="line"/>
+      <point x="296" y="551"/>
+      <point x="495" y="300"/>
+      <point x="484" y="223" type="qcurve"/>
+      <point x="446" y="22"/>
+      <point x="268" y="-161"/>
+      <point x="156" y="-288"/>
+      <point x="-64" y="-259" type="qcurve"/>
+      <point x="50" y="-629" type="line"/>
+      <point x="235" y="-545"/>
+      <point x="444" y="-386"/>
+      <point x="589" y="-136"/>
+      <point x="660" y="53" type="qcurve"/>
+      <point x="701" y="20"/>
+      <point x="800" y="4"/>
+    </contour>
+    <contour>
+      <point x="582" y="1238" type="curve" smooth="yes"/>
+      <point x="517" y="1329"/>
+      <point x="480" y="1381"/>
+      <point x="396" y="1329" type="curve" smooth="yes"/>
+      <point x="394" y="1303"/>
+      <point x="333" y="1255"/>
+      <point x="440" y="1145" type="curve" smooth="yes"/>
+      <point x="469" y="1085"/>
+      <point x="529" y="1003"/>
+      <point x="538" y="1033" type="curve" smooth="yes"/>
+      <point x="599" y="998"/>
+      <point x="610" y="1125"/>
+    </contour>
+  </outline>
+</glyph>

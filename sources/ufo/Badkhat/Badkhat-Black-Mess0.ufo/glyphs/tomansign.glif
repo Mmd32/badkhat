@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tomansign" format="2">
+  <advance width="2124"/>
+  <unicode hex="E000"/>
+  <outline>
+    <contour>
+      <point x="1260" y="0" type="line"/>
+      <point x="1402" y="0"/>
+      <point x="1650" y="37"/>
+      <point x="1838" y="137"/>
+      <point x="1944" y="328"/>
+      <point x="1944" y="515" type="qcurve"/>
+      <point x="1944" y="635"/>
+      <point x="1920" y="882"/>
+      <point x="1899" y="985" type="qcurve"/>
+      <point x="1608" y="913" type="line"/>
+      <point x="1629" y="822"/>
+      <point x="1663" y="592"/>
+      <point x="1663" y="499" type="qcurve"/>
+      <point x="1663" y="440"/>
+      <point x="1613" y="366"/>
+      <point x="1513" y="327"/>
+      <point x="1364" y="310"/>
+      <point x="1263" y="310" type="qcurve"/>
+      <point x="1019" y="310" type="line"/>
+      <point x="912" y="310"/>
+      <point x="715" y="323"/>
+      <point x="559" y="369"/>
+      <point x="467" y="475"/>
+      <point x="467" y="573" type="qcurve"/>
+      <point x="467" y="654"/>
+      <point x="507" y="828"/>
+      <point x="524" y="886" type="qcurve"/>
+      <point x="257" y="987" type="line"/>
+      <point x="225" y="910"/>
+      <point x="181" y="682"/>
+      <point x="181" y="551" type="qcurve"/>
+      <point x="181" y="352"/>
+      <point x="309" y="151"/>
+      <point x="538" y="42"/>
+      <point x="843" y="0"/>
+      <point x="1019" y="0" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="463" y="1054" type="line"/>
+      <point x="1662" y="1054" type="line"/>
+      <point x="1662" y="1264" type="line"/>
+      <point x="463" y="1264" type="line"/>
+    </contour>
+    <contour>
+      <point x="463" y="1412" type="line"/>
+      <point x="1662" y="1412" type="line"/>
+      <point x="1662" y="1622" type="line"/>
+      <point x="463" y="1622" type="line"/>
+    </contour>
+  </outline>
+</glyph>

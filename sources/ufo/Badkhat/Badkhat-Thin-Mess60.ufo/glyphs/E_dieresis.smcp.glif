@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edieresis.smcp" format="2">
+  <advance width="932"/>
+  <anchor x="534" y="1205" name="Anchor-0"/>
+  <anchor x="543" y="20" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="855" y="32" type="line"/>
+      <point x="853" y="-15" type="line"/>
+      <point x="153" y="10" type="line"/>
+      <point x="148" y="67" type="line"/>
+    </contour>
+    <contour>
+      <point x="199" y="1085" type="line"/>
+      <point x="185" y="7" type="line"/>
+      <point x="130" y="13" type="line"/>
+      <point x="141" y="1087" type="line"/>
+    </contour>
+    <contour>
+      <point x="792" y="550" type="line"/>
+      <point x="787" y="501" type="line"/>
+      <point x="182" y="533" type="line"/>
+      <point x="179" y="579" type="line"/>
+    </contour>
+    <contour>
+      <point x="822" y="1066" type="line"/>
+      <point x="813" y="1015" type="line"/>
+      <point x="151" y="1037" type="line"/>
+      <point x="165" y="1086" type="line"/>
+    </contour>
+    <contour>
+      <point x="291" y="1343" type="qcurve"/>
+      <point x="290" y="1364"/>
+      <point x="326" y="1392"/>
+      <point x="350" y="1388" type="qcurve"/>
+      <point x="370" y="1387"/>
+      <point x="385" y="1350"/>
+      <point x="389" y="1319" type="qcurve"/>
+      <point x="382" y="1300"/>
+      <point x="353" y="1264"/>
+      <point x="328" y="1271" type="qcurve"/>
+      <point x="305" y="1278"/>
+      <point x="279" y="1319"/>
+    </contour>
+    <contour>
+      <point x="657" y="1301" type="qcurve"/>
+      <point x="657" y="1324"/>
+      <point x="676" y="1353"/>
+      <point x="708" y="1360" type="qcurve"/>
+      <point x="726" y="1359"/>
+      <point x="759" y="1334"/>
+      <point x="767" y="1313" type="qcurve"/>
+      <point x="774" y="1300"/>
+      <point x="746" y="1258"/>
+      <point x="720" y="1258" type="qcurve"/>
+      <point x="699" y="1252"/>
+      <point x="654" y="1275"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.tnum" format="2">
+  <advance width="1508"/>
+  <outline>
+    <contour>
+      <point x="1045" y="1103" type="line"/>
+      <point x="876" y="-11" type="line"/>
+      <point x="690" y="-35" type="line"/>
+      <point x="840" y="892" type="line"/>
+      <point x="471" y="749" type="line"/>
+      <point x="494" y="890" type="line"/>
+      <point x="1015" y="1104" type="line"/>
+    </contour>
+  </outline>
+</glyph>

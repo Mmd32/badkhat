@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lira.smcp" format="2">
+  <advance width="917"/>
+  <outline>
+    <contour>
+      <point x="691" y="620" type="line"/>
+      <point x="686" y="571" type="line"/>
+      <point x="55" y="572" type="line"/>
+      <point x="60" y="619" type="line"/>
+    </contour>
+    <contour>
+      <point x="669" y="411" type="line"/>
+      <point x="665" y="352" type="line"/>
+      <point x="36" y="378" type="line"/>
+      <point x="44" y="430" type="line"/>
+    </contour>
+    <contour>
+      <point x="804" y="-41" type="line"/>
+      <point x="30" y="-4" type="line"/>
+      <point x="35" y="49" type="line"/>
+      <point x="810" y="7" type="line"/>
+    </contour>
+    <contour>
+      <point x="261" y="678" type="qcurve"/>
+      <point x="253" y="452" type="line"/>
+      <point x="259" y="367"/>
+      <point x="237" y="210"/>
+      <point x="165" y="64"/>
+      <point x="94" y="20" type="qcurve"/>
+      <point x="43" y="48" type="line"/>
+      <point x="88" y="63"/>
+      <point x="159" y="163"/>
+      <point x="201" y="286"/>
+      <point x="217" y="401"/>
+      <point x="215" y="453" type="qcurve"/>
+      <point x="222" y="677" type="line"/>
+      <point x="250" y="851"/>
+      <point x="420" y="1080"/>
+      <point x="584" y="1095" type="qcurve"/>
+      <point x="677" y="1088"/>
+      <point x="797" y="976"/>
+      <point x="831" y="829"/>
+      <point x="829" y="723" type="qcurve"/>
+      <point x="790" y="730" type="line"/>
+      <point x="793" y="885"/>
+      <point x="682" y="1032"/>
+      <point x="578" y="1045" type="qcurve"/>
+      <point x="431" y="1031"/>
+      <point x="291" y="834"/>
+    </contour>
+  </outline>
+</glyph>

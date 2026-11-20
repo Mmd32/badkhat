@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iacute.smcp" format="2">
+  <advance width="508"/>
+  <anchor x="211" y="1209" name="Anchor-0"/>
+  <anchor x="200" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="412" y="1088" type="line"/>
+      <point x="391" y="28" type="line"/>
+      <point x="24" y="-36" type="line"/>
+      <point x="168" y="1104" type="line"/>
+    </contour>
+    <contour>
+      <point x="155" y="1171" type="line"/>
+      <point x="278" y="1414" type="line"/>
+      <point x="627" y="1456" type="line"/>
+      <point x="358" y="1162" type="line"/>
+    </contour>
+  </outline>
+</glyph>

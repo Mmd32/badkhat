@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AEacute.smcp" format="2">
+  <advance width="1444"/>
+  <anchor x="851" y="1173" name="Anchor-0"/>
+  <anchor x="812" y="-3" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1353" y="38" type="line"/>
+      <point x="1349" y="4" type="line"/>
+      <point x="707" y="-3" type="line"/>
+      <point x="701" y="37" type="line"/>
+    </contour>
+    <contour>
+      <point x="1309" y="571" type="line"/>
+      <point x="1304" y="511" type="line"/>
+      <point x="722" y="520" type="line"/>
+      <point x="730" y="588" type="line"/>
+    </contour>
+    <contour>
+      <point x="1401" y="1048" type="line"/>
+      <point x="1398" y="991" type="line"/>
+      <point x="724" y="1021" type="line"/>
+      <point x="737" y="1069" type="line"/>
+    </contour>
+    <contour>
+      <point x="717" y="1036" type="line"/>
+      <point x="41" y="1" type="line"/>
+      <point x="-14" y="-1" type="line"/>
+      <point x="698" y="1068" type="line"/>
+      <point x="743" y="1070" type="line"/>
+    </contour>
+    <contour>
+      <point x="734" y="334" type="line"/>
+      <point x="730" y="286" type="line"/>
+      <point x="198" y="308" type="line"/>
+      <point x="210" y="362" type="line"/>
+    </contour>
+    <contour>
+      <point x="765" y="1067" type="line"/>
+      <point x="733" y="-2" type="line"/>
+      <point x="684" y="-2" type="line"/>
+      <point x="714" y="1070" type="line"/>
+    </contour>
+    <contour>
+      <point x="713" y="1236" type="line"/>
+      <point x="981" y="1367" type="line"/>
+      <point x="1039" y="1368" type="line"/>
+      <point x="783" y="1194" type="line"/>
+    </contour>
+  </outline>
+</glyph>

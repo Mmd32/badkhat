@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE77" format="2">
+  <advance width="630"/>
+  <unicode hex="FE77"/>
+  <anchor x="347" y="-117" name="Anchor-2"/>
+  <anchor x="333" y="1354" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="105" y="333" type="line"/>
+      <point x="-29" y="213" type="line"/>
+      <point x="226" y="-105" type="line"/>
+      <point x="396" y="63" type="line"/>
+    </contour>
+    <contour>
+      <point x="402" y="485" type="line"/>
+      <point x="165" y="224" type="line"/>
+      <point x="467" y="-100" type="line"/>
+      <point x="703" y="219" type="line"/>
+    </contour>
+    <contour>
+      <point x="84" y="1170" type="line"/>
+      <point x="541" y="1237" type="line"/>
+      <point x="510" y="1314" type="line"/>
+      <point x="80" y="1242" type="line"/>
+    </contour>
+  </outline>
+</glyph>

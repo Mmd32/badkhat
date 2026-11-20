@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nacute" format="2">
+  <advance width="1359"/>
+  <unicode hex="0143"/>
+  <anchor x="720" y="1484" name="Anchor-0"/>
+  <anchor x="627" y="59" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1145" y="1334" type="line"/>
+      <point x="1166" y="32" type="line"/>
+      <point x="1015" y="31" type="line"/>
+      <point x="369" y="1044" type="line"/>
+      <point x="305" y="5" type="line"/>
+      <point x="149" y="-9" type="line"/>
+      <point x="137" y="1312" type="line"/>
+      <point x="352" y="1327" type="line"/>
+      <point x="1026" y="307" type="line"/>
+      <point x="979" y="1333" type="line"/>
+    </contour>
+    <contour>
+      <point x="686" y="1317" type="line"/>
+      <point x="767" y="1689" type="line"/>
+      <point x="980" y="1770" type="line"/>
+      <point x="831" y="1372" type="line"/>
+    </contour>
+  </outline>
+</glyph>

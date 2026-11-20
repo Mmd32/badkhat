@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ucircumflex" format="2">
+  <advance width="1269"/>
+  <unicode hex="00DB"/>
+  <anchor x="699" y="1544" name="Anchor-0"/>
+  <anchor x="633" y="-38" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1095" y="1359" type="line"/>
+      <point x="1150" y="1383" type="line"/>
+      <point x="1118" y="422" type="line"/>
+      <point x="1100" y="268"/>
+      <point x="948" y="66"/>
+      <point x="792" y="-2"/>
+      <point x="649" y="-62" type="qcurve"/>
+      <point x="504" y="-39"/>
+      <point x="272" y="74"/>
+      <point x="200" y="254"/>
+      <point x="207" y="443" type="qcurve"/>
+      <point x="227" y="1409" type="line"/>
+      <point x="262" y="1412" type="line"/>
+      <point x="263" y="419" type="line"/>
+      <point x="244" y="278"/>
+      <point x="327" y="127"/>
+      <point x="491" y="19"/>
+      <point x="653" y="9" type="qcurve"/>
+      <point x="803" y="51"/>
+      <point x="949" y="128"/>
+      <point x="1065" y="310"/>
+      <point x="1066" y="433" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="771" y="1708" type="line"/>
+      <point x="892" y="1519" type="line"/>
+      <point x="889" y="1508" type="line"/>
+      <point x="851" y="1496" type="line"/>
+      <point x="759" y="1663" type="line"/>
+      <point x="533" y="1465" type="line"/>
+      <point x="467" y="1451" type="line"/>
+      <point x="473" y="1462" type="line"/>
+      <point x="746" y="1694" type="line"/>
+    </contour>
+  </outline>
+</glyph>

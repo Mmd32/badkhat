@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Z" format="2">
+  <advance width="1162"/>
+  <unicode hex="005A"/>
+  <anchor x="553" y="1555" name="Anchor-0"/>
+  <anchor x="487" y="-24" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1095" y="308" type="line"/>
+      <point x="1093" y="-10" type="line"/>
+      <point x="157" y="-96" type="line"/>
+      <point x="183" y="210" type="line"/>
+    </contour>
+    <contour>
+      <point x="1070" y="1159" type="line"/>
+      <point x="237" y="-38" type="line"/>
+      <point x="85" y="-115" type="line"/>
+      <point x="132" y="140" type="line"/>
+      <point x="833" y="1332" type="line"/>
+      <point x="1159" y="1406" type="line"/>
+    </contour>
+    <contour>
+      <point x="968" y="1369" type="line"/>
+      <point x="942" y="1069" type="line"/>
+      <point x="71" y="1119" type="line"/>
+      <point x="111" y="1370" type="line"/>
+    </contour>
+  </outline>
+</glyph>

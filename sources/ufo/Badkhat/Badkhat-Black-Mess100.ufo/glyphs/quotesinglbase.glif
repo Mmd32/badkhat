@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesinglbase" format="2">
+  <advance width="517"/>
+  <unicode hex="201A"/>
+  <outline>
+    <contour>
+      <point x="361" y="248" type="line"/>
+      <point x="399" y="7" type="line"/>
+      <point x="379" y="-62"/>
+      <point x="269" y="-173"/>
+      <point x="156" y="-247"/>
+      <point x="146" y="-349" type="qcurve"/>
+      <point x="13" y="-266" type="line"/>
+      <point x="154" y="-189"/>
+      <point x="144" y="-129"/>
+      <point x="123" y="-11" type="qcurve"/>
+      <point x="62" y="220" type="line"/>
+    </contour>
+  </outline>
+</glyph>

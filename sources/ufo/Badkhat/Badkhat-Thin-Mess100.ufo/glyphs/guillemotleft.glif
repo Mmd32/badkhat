@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotleft" format="2">
+  <advance width="798"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <contour>
+      <point x="383" y="80" type="line"/>
+      <point x="300" y="229"/>
+      <point x="202" y="335"/>
+      <point x="181" y="387" type="qcurve"/>
+      <point x="217" y="448"/>
+      <point x="295" y="601"/>
+      <point x="375" y="730" type="qcurve"/>
+      <point x="350" y="748" type="line"/>
+      <point x="262" y="618"/>
+      <point x="178" y="452"/>
+      <point x="147" y="382" type="qcurve"/>
+      <point x="152" y="325"/>
+      <point x="251" y="218"/>
+      <point x="356" y="48" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="769" y="75" type="line"/>
+      <point x="637" y="173"/>
+      <point x="536" y="294"/>
+      <point x="503" y="367" type="qcurve"/>
+      <point x="500" y="471"/>
+      <point x="564" y="645"/>
+      <point x="688" y="762" type="qcurve"/>
+      <point x="671" y="788" type="line"/>
+      <point x="525" y="653"/>
+      <point x="450" y="477"/>
+      <point x="441" y="379" type="qcurve"/>
+      <point x="476" y="297"/>
+      <point x="574" y="154"/>
+      <point x="743" y="42" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFBA9" format="2">
+  <advance width="1061"/>
+  <unicode hex="FBA9"/>
+  <anchor x="665" y="-689" name="Anchor-2"/>
+  <anchor x="478" y="900" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="675" y="-384" type="qcurve"/>
+      <point x="668" y="-308"/>
+      <point x="760" y="-145"/>
+      <point x="913" y="-62"/>
+      <point x="1022" y="-22" type="qcurve"/>
+      <point x="1082" y="0" type="line"/>
+      <point x="1082" y="62" type="line"/>
+      <point x="1015" y="45" type="line"/>
+      <point x="907" y="0"/>
+      <point x="807" y="-36"/>
+      <point x="647" y="-197"/>
+      <point x="603" y="-350"/>
+      <point x="654" y="-457" type="qcurve"/>
+      <point x="532" y="-418"/>
+      <point x="412" y="-281"/>
+      <point x="319" y="-109"/>
+      <point x="331" y="-5" type="qcurve"/>
+      <point x="327" y="61"/>
+      <point x="348" y="119"/>
+      <point x="398" y="157"/>
+      <point x="451" y="194" type="qcurve"/>
+      <point x="433" y="246" type="line"/>
+      <point x="356" y="187"/>
+      <point x="221" y="122"/>
+      <point x="164" y="47"/>
+      <point x="70" y="54" type="qcurve"/>
+      <point x="-21" y="62" type="line"/>
+      <point x="-21" y="0" type="line"/>
+      <point x="70" y="-3" type="line"/>
+      <point x="169" y="-16"/>
+      <point x="237" y="45"/>
+      <point x="271" y="90" type="qcurve"/>
+      <point x="283" y="-101"/>
+      <point x="342" y="-292"/>
+      <point x="516" y="-443"/>
+      <point x="667" y="-521" type="qcurve"/>
+      <point x="717" y="-473" type="line"/>
+      <point x="704" y="-443"/>
+      <point x="680" y="-397"/>
+    </contour>
+  </outline>
+</glyph>

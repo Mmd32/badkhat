@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jcircumflex.smcp" format="2">
+  <advance width="899"/>
+  <anchor x="672" y="1243" name="Anchor-0"/>
+  <anchor x="441" y="-49" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="699" y="327" type="qcurve"/>
+      <point x="662" y="1075" type="line"/>
+      <point x="745" y="1080" type="line"/>
+      <point x="739" y="342" type="line"/>
+      <point x="745" y="247"/>
+      <point x="673" y="48"/>
+      <point x="554" y="-42"/>
+      <point x="429" y="-54" type="qcurve"/>
+      <point x="291" y="-54"/>
+      <point x="114" y="16"/>
+      <point x="45" y="237"/>
+      <point x="76" y="340" type="qcurve"/>
+      <point x="124" y="324" type="line"/>
+      <point x="102" y="186"/>
+      <point x="239" y="14"/>
+      <point x="417" y="-4" type="qcurve"/>
+      <point x="575" y="12"/>
+      <point x="713" y="181"/>
+    </contour>
+    <contour>
+      <point x="753" y="1417" type="line"/>
+      <point x="954" y="1210" type="line"/>
+      <point x="954" y="1201" type="line"/>
+      <point x="899" y="1185" type="line"/>
+      <point x="718" y="1372" type="line"/>
+      <point x="497" y="1228" type="line"/>
+      <point x="441" y="1240" type="line"/>
+      <point x="447" y="1250" type="line"/>
+      <point x="707" y="1431" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,19 @@
+name: Glyph looks wrong or is hard to read
+description: A letter, dot, join, diacritic or number that is too messy or broken
+labels: [glyph]
+body:
+  - type: input
+    id: text
+    attributes: { label: The text, description: "Paste the exact characters (copy, don't retype)", placeholder: "مثلاً: پژوهش" }
+    validations: { required: true }
+  - type: input
+    id: settings
+    attributes: { label: "Weight / MESS / size", placeholder: "wght 400, MESS 60, 18px" }
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes: { label: Where did you see it, options: [Chrome, Safari, Firefox, Figma, Photoshop/Illustrator, Word/PowerPoint, iOS/Android app, Other] }
+  - type: textarea
+    id: what
+    attributes: { label: What is wrong, description: "Screenshot welcome. Which letter, which form (isolated/initial/medial/final)?" }
+    validations: { required: true }

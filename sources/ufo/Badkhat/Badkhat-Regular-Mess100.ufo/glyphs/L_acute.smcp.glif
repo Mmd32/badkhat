@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lacute.smcp" format="2">
+  <advance width="883"/>
+  <anchor x="187" y="1259" name="Anchor-0"/>
+  <anchor x="474" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="895" y="153" type="line"/>
+      <point x="841" y="2" type="line"/>
+      <point x="264" y="-10" type="line"/>
+      <point x="281" y="146" type="line"/>
+    </contour>
+    <contour>
+      <point x="274" y="1107" type="line"/>
+      <point x="293" y="2" type="line"/>
+      <point x="101" y="-11" type="line"/>
+      <point x="128" y="1142" type="line"/>
+    </contour>
+    <contour>
+      <point x="97" y="1244" type="line"/>
+      <point x="306" y="1473" type="line"/>
+      <point x="498" y="1440" type="line"/>
+      <point x="226" y="1229" type="line"/>
+    </contour>
+  </outline>
+</glyph>

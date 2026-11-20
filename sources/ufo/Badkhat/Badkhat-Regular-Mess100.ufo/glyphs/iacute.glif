@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iacute" format="2">
+  <advance width="472"/>
+  <unicode hex="00ED"/>
+  <anchor x="195" y="1236" name="Anchor-0"/>
+  <anchor x="209" y="-20" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="343" y="1033" type="line"/>
+      <point x="299" y="-16" type="line"/>
+      <point x="84" y="-6" type="line"/>
+      <point x="113" y="1011" type="line"/>
+    </contour>
+    <contour>
+      <point x="108" y="1223" type="line"/>
+      <point x="317" y="1426" type="line"/>
+      <point x="533" y="1416" type="line"/>
+      <point x="260" y="1192" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ograve" format="2">
+  <advance width="1310"/>
+  <unicode hex="00D2"/>
+  <anchor x="668" y="1516" name="Anchor-0"/>
+  <anchor x="703" y="11" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1197" y="785" type="qcurve"/>
+      <point x="1215" y="670" type="line"/>
+      <point x="1158" y="420"/>
+      <point x="976" y="197"/>
+      <point x="814" y="58"/>
+      <point x="703" y="-2" type="qcurve"/>
+      <point x="479" y="-46"/>
+      <point x="225" y="69"/>
+      <point x="105" y="399"/>
+      <point x="82" y="648" type="qcurve"/>
+      <point x="51" y="706" type="line"/>
+      <point x="143" y="910"/>
+      <point x="333" y="1159"/>
+      <point x="514" y="1353"/>
+      <point x="637" y="1383" type="qcurve"/>
+      <point x="777" y="1357"/>
+      <point x="1064" y="1218"/>
+      <point x="1170" y="1037"/>
+    </contour>
+    <contour>
+      <point x="1028" y="710" type="qcurve"/>
+      <point x="1070" y="817" type="line"/>
+      <point x="982" y="976"/>
+      <point x="915" y="1145"/>
+      <point x="787" y="1242"/>
+      <point x="667" y="1207" type="qcurve"/>
+      <point x="602" y="1233"/>
+      <point x="449" y="1110"/>
+      <point x="290" y="909"/>
+      <point x="268" y="749" type="qcurve"/>
+      <point x="262" y="601" type="line"/>
+      <point x="289" y="440"/>
+      <point x="376" y="171"/>
+      <point x="563" y="117"/>
+      <point x="652" y="98" type="qcurve"/>
+      <point x="776" y="120"/>
+      <point x="884" y="256"/>
+      <point x="1027" y="490"/>
+    </contour>
+    <contour>
+      <point x="639" y="1681" type="line"/>
+      <point x="629" y="1451" type="line"/>
+      <point x="548" y="1538" type="line"/>
+      <point x="530" y="1765" type="line"/>
+    </contour>
+  </outline>
+</glyph>

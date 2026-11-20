@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflex" format="2">
+  <advance width="1083"/>
+  <unicode hex="00CA"/>
+  <anchor x="597" y="1525" name="Anchor-0"/>
+  <anchor x="563" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="950" y="116" type="line"/>
+      <point x="928" y="-52" type="line"/>
+      <point x="292" y="34" type="line"/>
+      <point x="303" y="158" type="line"/>
+    </contour>
+    <contour>
+      <point x="407" y="1345" type="line"/>
+      <point x="336" y="38" type="line"/>
+      <point x="118" y="33" type="line"/>
+      <point x="231" y="1320" type="line"/>
+    </contour>
+    <contour>
+      <point x="914" y="809" type="line"/>
+      <point x="926" y="633" type="line"/>
+      <point x="326" y="605" type="line"/>
+      <point x="327" y="771" type="line"/>
+    </contour>
+    <contour>
+      <point x="1070" y="1365" type="line"/>
+      <point x="1074" y="1199" type="line"/>
+      <point x="313" y="1203" type="line"/>
+      <point x="362" y="1331" type="line"/>
+    </contour>
+    <contour>
+      <point x="677" y="1768" type="line"/>
+      <point x="887" y="1457" type="line"/>
+      <point x="872" y="1441" type="line"/>
+      <point x="733" y="1452" type="line"/>
+      <point x="597" y="1651" type="line"/>
+      <point x="511" y="1480" type="line"/>
+      <point x="400" y="1433" type="line"/>
+      <point x="409" y="1436" type="line"/>
+      <point x="589" y="1741" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yacute.smcp" format="2">
+  <advance width="1042"/>
+  <anchor x="524" y="1215" name="Anchor-0"/>
+  <anchor x="516" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="479" y="539" type="line"/>
+      <point x="711" y="1048" type="line"/>
+      <point x="1050" y="1083" type="line"/>
+      <point x="643" y="357" type="line"/>
+      <point x="504" y="350" type="line"/>
+    </contour>
+    <contour>
+      <point x="344" y="1074" type="line"/>
+      <point x="607" y="541" type="line"/>
+      <point x="561" y="366" type="line"/>
+      <point x="364" y="355" type="line"/>
+      <point x="-8" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="688" y="531" type="line"/>
+      <point x="672" y="18" type="line"/>
+      <point x="321" y="-36" type="line"/>
+      <point x="369" y="529" type="line"/>
+    </contour>
+    <contour>
+      <point x="360" y="1135" type="line"/>
+      <point x="576" y="1421" type="line"/>
+      <point x="872" y="1438" type="line"/>
+      <point x="630" y="1146" type="line"/>
+    </contour>
+  </outline>
+</glyph>

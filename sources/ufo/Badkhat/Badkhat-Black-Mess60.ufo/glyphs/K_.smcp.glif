@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="K.smcp" format="2">
+  <advance width="1054"/>
+  <anchor x="509" y="1232" name="Anchor-0"/>
+  <anchor x="478" y="17" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="400" y="1076" type="line"/>
+      <point x="355" y="3" type="line"/>
+      <point x="14" y="-24" type="line"/>
+      <point x="88" y="1094" type="line"/>
+    </contour>
+    <contour>
+      <point x="1074" y="1083" type="line"/>
+      <point x="647" y="523" type="line"/>
+      <point x="366" y="301" type="line"/>
+      <point x="304" y="554" type="line"/>
+      <point x="464" y="746" type="line"/>
+      <point x="694" y="1070" type="line"/>
+    </contour>
+    <contour>
+      <point x="687" y="-10" type="line"/>
+      <point x="443" y="478" type="line"/>
+      <point x="676" y="617" type="line"/>
+      <point x="1074" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

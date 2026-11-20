@@ -1,0 +1,12 @@
+name: build-and-test
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt
+      - run: git clone --depth 1 https://github.com/dastyar-io/dastkhat-font ../dastkhat-font
+      - run: sh tests/run_all.sh ../dastkhat-font

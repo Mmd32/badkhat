@@ -1,0 +1,9 @@
+fontmake
+fonttools
+brotli
+ufoLib2
+numpy
+scipy
+pillow
+freetype-py
+uharfbuzz

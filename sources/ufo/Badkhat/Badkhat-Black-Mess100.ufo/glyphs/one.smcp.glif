@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.smcp" format="2">
+  <advance width="1001"/>
+  <outline>
+    <contour>
+      <point x="832" y="1114" type="line"/>
+      <point x="575" y="69" type="line"/>
+      <point x="341" y="69" type="line"/>
+      <point x="425" y="749" type="line"/>
+      <point x="145" y="715" type="line"/>
+      <point x="238" y="947" type="line"/>
+      <point x="807" y="1092" type="line"/>
+    </contour>
+  </outline>
+</glyph>

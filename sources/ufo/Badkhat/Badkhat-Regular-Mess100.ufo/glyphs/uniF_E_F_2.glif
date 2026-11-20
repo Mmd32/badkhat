@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFEF2" format="2">
+  <advance width="1382"/>
+  <unicode hex="FEF2"/>
+  <anchor x="685" y="-1013" name="Anchor-2"/>
+  <anchor x="445" y="730" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="718" y="-507" type="qcurve"/>
+      <point x="937" y="-475"/>
+      <point x="1105" y="-349"/>
+      <point x="1229" y="-217"/>
+      <point x="1381" y="-180"/>
+      <point x="1383" y="-113" type="qcurve"/>
+      <point x="1384" y="-84"/>
+      <point x="1377" y="-28"/>
+      <point x="1356" y="8" type="qcurve"/>
+      <point x="1403" y="-1" type="line"/>
+      <point x="1403" y="181" type="line"/>
+      <point x="873" y="175" type="line"/>
+      <point x="888" y="135"/>
+      <point x="873" y="138"/>
+      <point x="789" y="142" type="qcurve"/>
+      <point x="900" y="49" type="line"/>
+      <point x="920" y="37"/>
+      <point x="978" y="29"/>
+      <point x="1050" y="41" type="qcurve"/>
+      <point x="1091" y="63" type="line"/>
+      <point x="1058" y="86"/>
+      <point x="1107" y="22"/>
+      <point x="1128" y="-13" type="qcurve"/>
+      <point x="1152" y="-93"/>
+      <point x="1118" y="-195"/>
+      <point x="950" y="-234"/>
+      <point x="732" y="-340" type="qcurve"/>
+      <point x="561" y="-349"/>
+      <point x="431" y="-307"/>
+      <point x="272" y="-73"/>
+      <point x="249" y="57" type="qcurve"/>
+      <point x="242" y="149"/>
+      <point x="307" y="357"/>
+      <point x="367" y="484" type="qcurve"/>
+      <point x="302" y="514" type="line"/>
+      <point x="198" y="417"/>
+      <point x="143" y="284"/>
+      <point x="128" y="150" type="qcurve"/>
+      <point x="29" y="-79"/>
+      <point x="125" y="-429"/>
+      <point x="510" y="-631"/>
+    </contour>
+    <contour>
+      <point x="971" y="-980" type="curve" smooth="yes"/>
+      <point x="1053" y="-922"/>
+      <point x="1062" y="-904"/>
+      <point x="1051" y="-860" type="curve" smooth="yes"/>
+      <point x="1013" y="-759"/>
+      <point x="934" y="-746"/>
+      <point x="896" y="-785" type="curve" smooth="yes"/>
+      <point x="867" y="-812"/>
+      <point x="806" y="-859"/>
+      <point x="816" y="-902" type="curve" smooth="yes"/>
+      <point x="855" y="-927"/>
+      <point x="900" y="-973"/>
+    </contour>
+    <contour>
+      <point x="665" y="-773" type="curve" smooth="yes"/>
+      <point x="633" y="-746"/>
+      <point x="630" y="-756"/>
+      <point x="637" y="-724" type="curve" smooth="yes"/>
+      <point x="660" y="-688"/>
+      <point x="627" y="-697"/>
+      <point x="594" y="-794" type="curve" smooth="yes"/>
+      <point x="537" y="-816"/>
+      <point x="509" y="-835"/>
+      <point x="569" y="-888" type="curve" smooth="yes"/>
+      <point x="599" y="-921"/>
+      <point x="604" y="-829"/>
+    </contour>
+  </outline>
+</glyph>

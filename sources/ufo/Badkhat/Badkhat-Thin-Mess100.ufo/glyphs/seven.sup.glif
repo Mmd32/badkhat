@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.sup" format="2">
+  <advance width="677"/>
+  <outline>
+    <contour>
+      <point x="607" y="732" type="line"/>
+      <point x="607" y="704" type="line"/>
+      <point x="228" y="47" type="line"/>
+      <point x="175" y="47" type="line"/>
+      <point x="551" y="686" type="line"/>
+      <point x="42" y="693" type="line"/>
+      <point x="49" y="747" type="line"/>
+    </contour>
+  </outline>
+</glyph>

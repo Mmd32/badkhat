@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بدخط | Badkhat</title>
+<link rel="stylesheet" href="../Webfonts/badkhat.css">
+<style>
+  :root { --bg:#fbf6e9; --ink:#1b1712; --mute:#6d6558; --acc:#e4472b; --card:#fffdf7; --line:#e3dac4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#17140f; --ink:#f4ecdc; --mute:#a69c88; --acc:#ff7a5c; --card:#201c15; --line:#3a3326; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-badkhat); line-height:1.8; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 16px; }
+  header { padding:56px 0 24px; }
+  h1 { font-size:clamp(72px,18vw,200px); line-height:1.05; margin:0; font-weight:900; color:var(--acc); }
+  .sub { font-size:clamp(20px,3vw,30px); color:var(--mute); margin:8px 0 0; }
+  .latin { direction:ltr; font-weight:700; font-size:clamp(24px,4vw,44px); margin:8px 0 0; }
+  section { margin:36px 0; }
+  h2 { font-size:20px; color:var(--mute); font-weight:500; margin:0 0 10px; letter-spacing:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 22px; }
+  .tester { font-size:56px; line-height:1.6; min-height:200px; outline:none; width:100%; }
+  .ctl { display:flex; gap:16px; flex-wrap:wrap; align-items:center; margin-top:12px; color:var(--mute); font-size:16px; }
+  .ctl input[type=range] { width:200px; }
+  .w { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:10px; }
+  .w div { font-size:34px; padding:6px 0; border-bottom:1px dashed var(--line); }
+  .w small { font-family:system-ui,sans-serif; font-size:12px; color:var(--mute); margin-inline-end:10px; direction:ltr; display:inline-block; }
+  .en { direction:ltr; font-size:42px; line-height:1.4; }
+  .ui { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+  .btn { font:inherit; font-weight:700; font-size:20px; background:var(--acc); color:#fff; border:0; border-radius:12px; padding:8px 22px; }
+  .tag { font-weight:500; border:2px solid var(--ink); border-radius:999px; padding:2px 16px; font-size:18px; }
+  .price { font-family:var(--font-badkhat-fanum); font-size:40px; font-weight:800; }
+  footer { margin:40px 0 60px; color:var(--mute); font-size:15px; }
+  footer a { color:var(--acc); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>بدخط</h1>
+  <p class="sub">نوشتن هنر است، چه بدخط چه خوش‌خط</p>
+  <p class="latin" lang="en" dir="ltr">Badkhat, the font with terrible handwriting.</p>
+</header>
+
+<section>
+  <h2>امتحانش کن (روی متن بزن و تایپ کن)</h2>
+  <div class="card">
+    <div class="tester" id="t" contenteditable="true" spellcheck="false">همه‌ی پیش‌نویس‌های من این‌شکلی‌اند.<br><span dir="ltr" lang="en">The quick brown fox jumps over the lazy dog 0123456789</span></div>
+    <div class="ctl">
+      <label>وزن <input id="w" type="range" min="100" max="900" step="1" value="400"> <output id="wo">400</output></label>
+      <label>شلختگی (MESS) <input id="m" type="range" min="0" max="100" step="1" value="60"> <output id="mo">60</output></label>
+      <label>اندازه <input id="s" type="range" min="20" max="140" value="56"> <output id="so">56</output></label>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>۹ وزن، از Thin تا Black (یک فایل متغیر)</h2>
+  <div class="card w" id="weights"></div>
+</section>
+
+<section>
+  <h2>محور شلختگی: از دستخطِ تمیز تا بدخطِ وحشی (MESS ۰، ۳۰، ۶۰، ۱۰۰)</h2>
+  <div class="card" style="font-size:44px">
+    <div style="font-variation-settings:'MESS' 0"><small style="font:12px system-ui;color:var(--mute)">MESS 0</small> نوشتن هنر است، بدخط یا خوشخط</div>
+    <div style="font-variation-settings:'MESS' 30"><small style="font:12px system-ui;color:var(--mute)">MESS 30</small> نوشتن هنر است، بدخط یا خوشخط</div>
+    <div style="font-variation-settings:'MESS' 60"><small style="font:12px system-ui;color:var(--mute)">MESS 60</small> نوشتن هنر است، بدخط یا خوشخط</div>
+    <div style="font-variation-settings:'MESS' 100"><small style="font:12px system-ui;color:var(--mute)">MESS 100</small> نوشتن هنر است، بدخط یا خوشخط</div>
+  </div>
+</section>
+
+<section>
+  <h2>حروف و نقطه‌ها، چسبیدن حروف حفظ شده</h2>
+  <div class="card" style="font-size:44px">ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی<br>
+  ۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ، ؛ ؟ « » ﷼<br>سلام، پژوهشگرِ گچ‌کارِ نیشابوری! بِسمِ اللهِ الرَّحمنِ الرَّحيم</div>
+</section>
+
+<section>
+  <h2>Latin</h2>
+  <div class="card en">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; @ # ! ? ( ) { }</div>
+</section>
+
+<section>
+  <h2>داخل رابط کاربری</h2>
+  <div class="card ui">
+    <button class="btn">ثبت سفارش</button><span class="tag">جدید</span><span class="tag">تخفیف ویژه</span>
+    <span class="price" lang="fa">۱۲۸٬۵۰۰ تومان</span>
+    <span class="price" lang="fa" title="FaNum: ارقام لاتین نمایش فارسی دارند">98,000 → ۹۸,۰۰۰</span>
+  </div>
+</section>
+
+<footer>
+  <p>بدخط · مجوز <a href="../OFL.txt">SIL OFL 1.1</a> · مشتق از <a href="https://github.com/dastyar-io/dastkhat-font">دستخط</a> و <a href="https://github.com/rastikerdar/vazirmatn">وزیرمتن</a> · <a href="https://github.com/Mmd32/badkhat">GitHub</a></p>
+</footer>
+</div>
+<script>
+  const t=document.getElementById('t'), w=document.getElementById('w'), s=document.getElementById('s'), m=document.getElementById('m');
+  const upd=()=>{ t.style.fontWeight=w.value; t.style.fontSize=s.value+'px'; t.style.fontVariationSettings="'MESS' "+m.value; wo.textContent=w.value; so.textContent=s.value; mo.textContent=m.value; };
+  w.oninput=s.oninput=m.oninput=upd; upd();
+  const names={100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold',900:'Black'};
+  document.getElementById('weights').innerHTML=Object.entries(names).map(([k,n])=>`<div style="font-weight:${k}"><small>${k} ${n}</small>بدخط نوشتن هنر است <span lang="en" dir="ltr">Aa</span></div>`).join('');
+</script>
+</body>
+</html>

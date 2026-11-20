@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcommaaccent" format="2">
+  <advance width="392"/>
+  <unicode hex="013C"/>
+  <anchor x="267" y="1538" name="Anchor-0"/>
+  <anchor x="208" y="-3" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="245" y="1419" type="line"/>
+      <point x="202" y="-7" type="line"/>
+      <point x="150" y="4" type="line"/>
+      <point x="193" y="1406" type="line"/>
+    </contour>
+    <contour>
+      <point x="239" y="-88" type="line"/>
+      <point x="230" y="-174" type="line"/>
+      <point x="219" y="-221"/>
+      <point x="156" y="-337"/>
+      <point x="82" y="-375" type="qcurve"/>
+      <point x="76" y="-340" type="line"/>
+      <point x="113" y="-290"/>
+      <point x="174" y="-214"/>
+      <point x="172" y="-158" type="qcurve"/>
+      <point x="193" y="-95" type="line"/>
+    </contour>
+  </outline>
+</glyph>

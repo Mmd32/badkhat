@@ -1,0 +1,38 @@
+name: release
+on:
+  push: { tags: ['v*'] }
+  workflow_dispatch:
+    inputs:
+      version: { description: 'Version to release (creates tag v<version> on this commit)', required: true, default: '1.000' }
+      replace: { description: 'Delete an existing release and tag of this version first (re-release)', type: boolean, default: false }
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VER: ${{ github.event.inputs.version || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt
+      - run: git clone --depth 1 https://github.com/dastyar-io/dastkhat-font ../dastkhat-font
+      - run: sh tests/run_all.sh ../dastkhat-font      # build + every test must pass before anything is published
+      - name: Replace an existing release of the same version
+        if: ${{ github.event.inputs.replace == 'true' }}
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release delete "v${VER#v}" --cleanup-tag --yes || true
+      - name: Package
+        run: |
+          V="${VER#v}"
+          echo "V=$V" >> "$GITHUB_ENV"
+          mkdir -p dist/Badkhat-$V
+          cp -r fonts Webfonts OFL.txt THIRD-PARTY-NOTICES.txt AUTHORS.txt FONTLOG.txt README.md dist/Badkhat-$V/
+          (cd dist && zip -qr Badkhat-$V.zip Badkhat-$V)
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.V }}
+          target_commitish: ${{ github.sha }}
+          name: Badkhat ${{ env.V }}
+          files: dist/Badkhat-*.zip
+          generate_release_notes: true

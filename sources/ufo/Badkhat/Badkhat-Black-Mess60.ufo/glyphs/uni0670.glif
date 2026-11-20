@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0670" format="2">
+  <unicode hex="0670"/>
+  <anchor x="76" y="1120" name="_Anchor-3"/>
+  <anchor x="123" y="1436" name="Anchor-6"/>
+  <anchor x="76" y="1120" name="_Anchor-6"/>
+  <outline>
+    <contour>
+      <point x="21" y="1116" type="line"/>
+      <point x="122" y="1113" type="line"/>
+      <point x="186" y="1457" type="line"/>
+      <point x="80" y="1449" type="line"/>
+    </contour>
+  </outline>
+</glyph>

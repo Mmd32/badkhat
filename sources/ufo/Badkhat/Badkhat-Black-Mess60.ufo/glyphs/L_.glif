@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="L" format="2">
+  <advance width="1032"/>
+  <unicode hex="004C"/>
+  <anchor x="255" y="1477" name="Anchor-0"/>
+  <anchor x="614" y="3" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1015" y="274" type="line"/>
+      <point x="1006" y="-17" type="line"/>
+      <point x="331" y="2" type="line"/>
+      <point x="299" y="289" type="line"/>
+    </contour>
+    <contour>
+      <point x="447" y="1364" type="line"/>
+      <point x="456" y="7" type="line"/>
+      <point x="94" y="43" type="line"/>
+      <point x="94" y="1352" type="line"/>
+    </contour>
+  </outline>
+</glyph>

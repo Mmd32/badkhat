@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="NameMe.65703" format="2">
+  <advance width="517"/>
+  <outline>
+    <contour>
+      <point x="520" y="1211" type="line"/>
+      <point x="243" y="1233" type="line"/>
+      <point x="68" y="115" type="line"/>
+      <point x="313" y="101" type="line"/>
+    </contour>
+  </outline>
+</glyph>

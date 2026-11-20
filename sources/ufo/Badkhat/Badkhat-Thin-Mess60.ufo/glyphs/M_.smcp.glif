@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="M.smcp" format="2">
+  <advance width="1406"/>
+  <anchor x="722" y="1228" name="Anchor-0"/>
+  <anchor x="684" y="35" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="202" y="1124" type="line"/>
+      <point x="255" y="1123" type="line"/>
+      <point x="650" y="103" type="line"/>
+      <point x="1195" y="1094" type="line"/>
+      <point x="1249" y="1095" type="line"/>
+      <point x="692" y="25" type="line"/>
+      <point x="644" y="22" type="line"/>
+    </contour>
+    <contour>
+      <point x="190" y="1125" type="line"/>
+      <point x="235" y="1124" type="line"/>
+      <point x="234" y="517" type="line"/>
+      <point x="189" y="-9" type="line"/>
+      <point x="140" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="1216" y="1095" type="line"/>
+      <point x="1271" y="1093" type="line"/>
+      <point x="1191" y="-16" type="line"/>
+      <point x="1161" y="-8" type="line"/>
+      <point x="1182" y="518" type="line"/>
+    </contour>
+  </outline>
+</glyph>

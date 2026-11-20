@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="I" format="2">
+  <advance width="497"/>
+  <unicode hex="0049"/>
+  <anchor x="284" y="1498" name="Anchor-0"/>
+  <anchor x="253" y="19" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="290" y="1349" type="line"/>
+      <point x="266" y="10" type="line"/>
+      <point x="218" y="11" type="line"/>
+      <point x="237" y="1352" type="line"/>
+    </contour>
+  </outline>
+</glyph>

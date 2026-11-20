@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="y" format="2">
+  <advance width="910"/>
+  <unicode hex="0079"/>
+  <anchor x="463" y="1194" name="Anchor-0"/>
+  <anchor x="643" y="-131" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="455" y="85" type="line"/>
+      <point x="805" y="978" type="line"/>
+      <point x="857" y="982" type="line"/>
+      <point x="431" y="-155" type="line"/>
+      <point x="421" y="-187"/>
+      <point x="389" y="-276"/>
+      <point x="324" y="-356"/>
+      <point x="223" y="-410"/>
+      <point x="158" y="-422" type="qcurve"/>
+      <point x="144" y="-424"/>
+      <point x="100" y="-424"/>
+      <point x="90" y="-418" type="qcurve"/>
+      <point x="91" y="-370" type="line"/>
+      <point x="102" y="-372"/>
+      <point x="143" y="-376"/>
+      <point x="151" y="-375" type="qcurve"/>
+      <point x="246" y="-362"/>
+      <point x="356" y="-236"/>
+      <point x="385" y="-142" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="82" y="996" type="line"/>
+      <point x="458" y="50" type="line"/>
+      <point x="472" y="3" type="line"/>
+      <point x="432" y="-21" type="line"/>
+      <point x="24" y="993" type="line"/>
+    </contour>
+  </outline>
+</glyph>
