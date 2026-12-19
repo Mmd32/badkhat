@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <title>بدخط | نوشتن هنر است، چه خوش‌خط چه بدخط</title>
-    <meta name="description" content="نوشتن هنر است، چه خوش‌خط چه بدخط. فونت متغیر فارسی و لاتین بدخط با محور شلختگی (MESS 0–100) و ۹ وزن. رایگان و متن‌باز با مجوز SIL OFL 1.1." />
+    <title>بدخط | نوشتن هنر است؛ چه خوش‌خط، چه بدخط.</title>
+    <meta name="description" content="نوشتن هنر است؛ چه خوش‌خط، چه بدخط. فونت متغیر فارسی و لاتین بدخط با محور شلختگی (MESS 0–100) و ۹ وزن. ساخته‌ی پسر استیو، رایگان و متن‌باز با مجوز SIL OFL 1.1." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="بدخط | نوشتن هنر است، چه خوش‌خط چه بدخط" />
-    <meta property="og:description" content="نوشتن هنر است، چه خوش‌خط چه بدخط. فونت متغیر فارسی و لاتین با محور شلختگی (MESS) و ۹ وزن — رایگان و متن‌باز." />
+    <meta property="og:title" content="بدخط | نوشتن هنر است؛ چه خوش‌خط، چه بدخط." />
+    <meta property="og:description" content="نوشتن هنر است؛ چه خوش‌خط، چه بدخط. فونت متغیر فارسی و لاتین با محور شلختگی (MESS) و ۹ وزن — ساخته‌ی پسر استیو." />
     <meta property="og:image" content="https://mmd32.github.io/badkhat/Demos/og.png" />
     <meta property="og:locale" content="fa_IR" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -195,16 +195,28 @@
         letter-spacing: 0.04em;
       }
       .tagline {
-        margin: 14px 0 0;
-        font-size: clamp(20px, 3.4vw, 27px);
-        line-height: 1.9;
-        max-width: 34em;
+        margin: 18px 0 0;
+        font-size: clamp(26px, 4.6vw, 40px);
+        line-height: 1.55;
+        max-width: 24em;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      .tagline .sub-slogan {
+        display: inline-block;
+        color: var(--ink-soft);
+      }
+      .tagline .accent-mark {
+        color: var(--accent);
+        background: linear-gradient(transparent 68%, var(--highlight) 68%, var(--highlight) 94%, transparent 94%);
+        padding: 0 0.08em;
       }
       .tagline-en {
-        margin: 2px 0 0;
+        margin: 10px 0 0;
         font-size: 15px;
         color: var(--ink-soft);
         max-width: 40em;
+        line-height: 1.7;
       }
       .axis-chips {
         display: flex;
@@ -624,9 +636,9 @@
       <header class="hero">
         <h1 class="hero-word specimen"><span class="hl">بدخط</span></h1>
         <p class="hero-latin specimen" dir="ltr">Badkhat <span class="ver">v1.000</span></p>
-        <p class="tagline specimen">نوشتن هنر است، چه خوش‌خط چه بدخط</p>
+        <p class="tagline specimen">نوشتن هنر است؛<br /><span class="sub-slogan">چه خوش‌خط، <span class="accent-mark">چه بدخط.</span></span></p>
         <p class="tagline-en" dir="ltr" style="text-align:left">
-          Writing is an art — neat or messy. A free, open-source Persian + Latin variable font
+          <b>Writing is an art — neat or messy.</b> A free, open-source Persian + Latin variable font
           with a messiness dial. Slide <b>MESS</b> from clean handwriting to full notebook chaos — every sample on this page follows.
         </p>
         <div class="axis-chips" aria-label="محورهای فونت">
@@ -838,7 +850,7 @@
           License text and FAQ: <a href="https://openfontlicense.org" target="_blank" rel="noopener">openfontlicense.org</a>
         </p>
         <div class="colophon">
-          <span>ساخته‌ی <strong>پسر استیو</strong> · <a href="https://github.com/Mmd32/badkhat" rel="noopener">GitHub</a> · <a href="OFL.txt">OFL 1.1</a> · <a href="THIRD-PARTY-NOTICES.txt">اعتبارها</a></span>
+          <span>ساخته‌ی <a href="https://x.com/son_of_jobs" target="_blank" rel="noopener">پسر استیو</a> · <a href="https://github.com/Mmd32/badkhat" rel="noopener">GitHub</a> · <a href="OFL.txt">OFL 1.1</a> · <a href="THIRD-PARTY-NOTICES.txt">اعتبارها</a></span>
           <span class="signoff specimen">بدخط، ولی از ته دل.</span>
         </div>
       </footer>
