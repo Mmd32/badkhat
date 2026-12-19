@@ -1,270 +1,988 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بدخط | نوشتن هنر است، چه بدخط چه خوش‌خط</title>
-<meta name="description" content="نوشتن هنر است، چه بدخط چه خوش‌خط. بدخط یک فونت فارسی و لاتین رایگان و متن‌باز است که انگار یک آدم بدخط نوشته، ولی برای وب و اپ آماده است. فونت متغیر با محور شلختگی، ۹ وزن، WOFF2. ساخته‌ی پسر استیو.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="بدخط | نوشتن هنر است، چه بدخط چه خوش‌خط">
-<meta property="og:description" content="رایگان، متن‌باز، متغیر، با محور شلختگی. ساخته‌ی پسر استیو.">
-<meta property="og:image" content="https://mmd32.github.io/badkhat/Demos/og.png">
-<meta property="og:locale" content="fa_IR">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://mmd32.github.io/badkhat/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="Webfonts/fonts/Badkhat-Variable-core.woff2?v=1.000" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="Webfonts/badkhat.css">
-<style>
-  :root { --bg:#fbf6e9; --ink:#1b1712; --mute:#675f52; --acc:#d93a1f; --acc-ink:#fff; --card:#fffdf7; --line:#e3dac4; --code:#1b1712; --code-ink:#f4ecdc; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#16130e; --ink:#f4ecdc; --mute:#b0a690; --acc:#ff7a5c; --acc-ink:#1b1712; --card:#1f1b14; --line:#3a3326; --code:#0e0c09; --code-ink:#f4ecdc; }
-  }
-  * { box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-badkhat); line-height:1.9; font-size:18px; font-variation-settings:'MESS' 30; }
-  a { color:var(--acc); text-underline-offset:4px; }
-  .wrap { max-width:1040px; margin:0 auto; padding:0 16px; }
-  nav { display:flex; gap:20px; align-items:center; padding:18px 0; font-size:16px; flex-wrap:wrap; }
-  nav .brand { font-weight:800; font-size:20px; margin-inline-end:auto; text-decoration:none; color:var(--ink); font-variation-settings:'MESS' 60; }
-  nav a { color:var(--ink); text-decoration:none; }
-  nav a:hover { color:var(--acc); }
-  h1, h2, h3 { font-variation-settings:'MESS' 60; line-height:1.3; }
-  .hero { padding:32px 0 8px; }
-  .hero h1 { font-size:clamp(96px,26vw,240px); font-weight:900; color:var(--acc); margin:0; line-height:1; font-variation-settings:'MESS' 70; }
-  .slogan { text-wrap:balance; font-size:clamp(26px,4.6vw,44px); font-weight:800; margin:6px 0 0; font-variation-settings:'MESS' 60; line-height:1.4; }
-  .lead { font-size:clamp(19px,2.6vw,24px); max-width:32em; margin:14px 0 0; color:var(--mute); }
-  .latin { direction:ltr; text-align:start; color:var(--mute); font-size:17px; margin:6px 0 0; }
-  .cta { display:flex; gap:12px; flex-wrap:wrap; margin:26px 0 8px; }
-  .btn { display:inline-flex; align-items:center; gap:8px; font:inherit; font-weight:800; font-size:19px; border-radius:12px; padding:10px 24px; text-decoration:none; border:2px solid var(--acc); cursor:pointer; font-variation-settings:'MESS' 40; }
-  .btn.p { background:var(--acc); color:var(--acc-ink); }
-  .btn.s { background:transparent; color:var(--acc); }
-  .btn:focus-visible, input:focus-visible, button:focus-visible, [contenteditable]:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
-  section { margin:56px 0; }
-  h2 { font-size:clamp(26px,4vw,38px); margin:0 0 6px; }
-  .sub { color:var(--mute); margin:0 0 18px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 24px; }
-  .tester { font-size:clamp(34px,6vw,64px); line-height:1.7; min-height:220px; outline:none; }
-  .ctl { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px 24px; margin-top:16px; padding-top:16px; border-top:1px dashed var(--line); font-size:16px; color:var(--mute); }
-  .ctl label { display:flex; flex-direction:column; gap:4px; }
-  .ctl input { width:100%; accent-color:var(--acc); }
-  .ctl b { color:var(--ink); font-variant-numeric:tabular-nums; }
-  .presets { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
-  .chip { font:inherit; font-size:15px; background:transparent; color:var(--ink); border:1.5px solid var(--line); border-radius:999px; padding:2px 14px; cursor:pointer; }
-  .chip[aria-pressed="true"] { border-color:var(--acc); color:var(--acc); }
-  .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
-  .grid3 h3 { margin:0 0 4px; font-size:22px; }
-  .grid3 p { margin:0; color:var(--mute); font-size:16px; }
-  .mess { display:grid; gap:2px; font-size:clamp(26px,4.4vw,44px); }
-  .mess small { font:600 12px system-ui,sans-serif; color:var(--mute); direction:ltr; display:inline-block; width:64px; text-align:start; }
-  .weights { display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:0 28px; font-size:24px; }
-  .weights div { border-bottom:1px dashed var(--line); padding:4px 0; }
-  .weights small { font:600 12px system-ui,sans-serif; color:var(--mute); direction:ltr; display:inline-block; width:92px; text-align:start; }
-  .glyphs { font-size:clamp(26px,5vw,46px); line-height:1.8; word-spacing:.2em; overflow-wrap:anywhere; }
-  pre { direction:ltr; text-align:left; background:var(--code); color:var(--code-ink); border-radius:12px; padding:16px 18px; overflow-x:auto; font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace; margin:0; font-variation-settings:normal; }
-  .snip { position:relative; }
-  .snip .chip { position:absolute; top:10px; inset-inline-start:10px; background:var(--card); }
-  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
-  table { border-collapse:collapse; width:100%; font-size:16px; }
-  th, td { text-align:start; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
-  th { color:var(--mute); font-weight:600; }
-  td code, p code { direction:ltr; unicode-bidi:isolate; font:14px ui-monospace,Menlo,monospace; background:var(--line); border-radius:6px; padding:1px 6px; }
-  details { border-bottom:1px solid var(--line); padding:12px 0; }
-  summary { cursor:pointer; font-weight:800; font-size:19px; }
-  details p { margin:8px 0 0; color:var(--mute); }
-  footer { margin:60px 0 48px; padding-top:24px; border-top:1px solid var(--line); color:var(--mute); font-size:15px; display:flex; gap:12px 24px; flex-wrap:wrap; }
-  footer span:first-child { margin-inline-end:auto; }
-  .mock { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:18px; align-items:stretch; }
-  .m { border-radius:20px; overflow:hidden; position:relative; min-height:340px; display:flex; flex-direction:column; justify-content:space-between; padding:22px; }
-  .m small { font:600 11px system-ui,sans-serif; opacity:.7; direction:ltr; text-align:start; letter-spacing:.04em; }
-  .poster { background:var(--acc); color:#fff7e8; }
-  .poster b { font-size:clamp(44px,4.3vw,58px); line-height:.95; font-weight:900; font-variation-settings:'MESS' 80; display:block; }
-  .poster p { margin:0; font-size:19px; font-weight:600; }
-  .phone { background:#1b1712; color:#f4ecdc; }
-  .phone .scr { background:#fbf6e9; color:#1b1712; border-radius:22px; padding:20px 16px; margin:8px 0; display:flex; flex-direction:column; gap:12px; }
-  .phone .scr h4 { margin:0; font-size:30px; line-height:1.25; font-weight:800; }
-  .phone .pill { border:2px solid #1b1712; border-radius:999px; padding:4px 16px; font-size:17px; color:#675f52; }
-  .phone .go { background:var(--acc); color:#fff; border-radius:999px; padding:6px 16px; text-align:center; font-weight:800; font-size:19px; }
-  .quote { background:#f2b632; color:#1b1712; }
-  .quote b { font-size:clamp(30px,3.7vw,42px); line-height:1.35; font-weight:800; font-variation-settings:'MESS' 60; }
-  .menu { background:#223a7a; color:#fbf6e9; }
-  .menu h4 { margin:0 0 8px; font-size:34px; font-weight:900; font-variation-settings:'MESS' 70; }
-  .menu li { list-style:none; display:flex; justify-content:space-between; gap:10px; font-size:19px; white-space:nowrap; border-bottom:1.5px dashed rgba(251,246,233,.4); padding:2px 0; }
-  .menu ul { margin:0; padding:0; font-family:var(--font-badkhat-fanum); }
-  .ui { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
-  .tag { border:2px solid var(--ink); border-radius:999px; padding:0 16px; font-size:17px; }
-  .price { font-family:var(--font-badkhat-fanum); font-size:38px; font-weight:800; }
-  @media (max-width:560px) { body { font-size:17px; } .card { padding:16px; } }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
-</style>
-</head>
-<body>
-<div class="wrap">
-<nav aria-label="منو">
-  <a class="brand" href="#top">بدخط</a>
-  <a href="#try">امتحانش کن</a>
-  <a href="#mess">محور شلختگی</a>
-  <a href="#use">استفاده</a>
-  <a href="#faq">سؤال‌ها</a>
-  <a href="https://github.com/Mmd32/badkhat" rel="noopener">GitHub</a>
-</nav>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>بدخط | نوشتن هنر است، چه خوش‌خط چه بدخط</title>
+    <meta name="description" content="نوشتن هنر است، چه خوش‌خط چه بدخط. فونت متغیر فارسی و لاتین بدخط با محور شلختگی (MESS 0–100) و ۹ وزن. رایگان و متن‌باز با مجوز SIL OFL 1.1." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="بدخط | نوشتن هنر است، چه خوش‌خط چه بدخط" />
+    <meta property="og:description" content="نوشتن هنر است، چه خوش‌خط چه بدخط. فونت متغیر فارسی و لاتین با محور شلختگی (MESS) و ۹ وزن — رایگان و متن‌باز." />
+    <meta property="og:image" content="https://mmd32.github.io/badkhat/Demos/og.png" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://mmd32.github.io/badkhat/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="Webfonts/fonts/Badkhat-Variable-core.woff2?v=1.000" as="font" type="font/woff2" crossorigin />
+    <style>
+      @font-face {
+        font-family: "Badkhat";
+        src: url("Webfonts/fonts/Badkhat-Variable-core.woff2?v=1.000") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+        font-display: swap;
+      }
 
-<header class="hero" id="top">
-  <h1>بدخط</h1>
-  <p class="slogan">نوشتن هنر است، چه بدخط چه خوش‌خط</p>
-  <p class="lead">یه فونت فارسی که انگار وسط یه جلسه‌ی کسل‌کننده، پشت یه رسید نوشته شده. ولی نقطه‌هاش سر جاشونه، حروفش هنوز به هم می‌چسبه و برای وب و اپ آماده‌ست.</p>
-  <p class="latin" lang="en" dir="ltr">Badkhat: a Persian + Latin typeface with terrible handwriting. Free, open source, variable.</p>
-  <div class="cta">
-    <a class="btn p" href="https://github.com/Mmd32/badkhat/releases/latest" rel="noopener">دانلود (رایگان)</a>
-    <a class="btn s" href="#use">کد را بردار</a>
-  </div>
-</header>
+      :root {
+        --mess: 60;
+        --wght: 400;
+        --tester-size: 44px;
 
-<section id="try" aria-labelledby="t-h">
-  <h2 id="t-h">امتحانش کن</h2>
-  <p class="sub">روی متن بزن و هر چی خواستی تایپ کن. اسلایدرها واقعاً از خود فونت متغیر می‌آیند.</p>
-  <div class="card">
-    <div class="tester" id="t" contenteditable="true" spellcheck="false" role="textbox" aria-label="متن آزمایشی"><span>همه‌ی پیش‌نویس‌های من این‌شکلی‌اند.</span><br><span dir="ltr" lang="en">Draft v7_final_REAL.docx</span></div>
-    <div class="presets" role="group" aria-label="پیش‌تنظیم شلختگی">
-      <button class="chip" data-m="0">تمیز ۰</button>
-      <button class="chip" data-m="25">متن ۲۵</button>
-      <button class="chip" data-m="60" aria-pressed="true">پیش‌فرض ۶۰</button>
-      <button class="chip" data-m="100">وحشی ۱۰۰</button>
-    </div>
-    <div class="ctl">
-      <label>شلختگی (MESS) <b id="mo">60</b><input id="m" type="range" min="0" max="100" value="60" aria-label="شلختگی"></label>
-      <label>وزن <b id="wo">400</b><input id="w" type="range" min="100" max="900" value="400" aria-label="وزن"></label>
-      <label>اندازه <b id="so">56</b><input id="s" type="range" min="20" max="140" value="56" aria-label="اندازه"></label>
-    </div>
-  </div>
-</section>
+        --desk: #e7e0cf;
+        --paper: #fbf7ea;
+        --paper-2: #f4ecd7;
+        --ink: #22305e;
+        --ink-soft: #4a5578;
+        --faint: #8a846e;
+        --rule: rgba(74, 110, 180, 0.20);
+        --margin-line: rgba(198, 74, 60, 0.45);
+        --accent: #b63a2c;
+        --accent-ink: #fff7ea;
+        --highlight: rgba(245, 197, 66, 0.45);
+        --card: rgba(255, 253, 246, 0.72);
+        --border: rgba(34, 48, 94, 0.16);
+        --control-bg: rgba(251, 247, 234, 0.92);
+        --shadow: 0 18px 50px rgba(60, 50, 20, 0.18), 0 2px 8px rgba(60, 50, 20, 0.12);
+        --ui: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+        --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --desk: #101218;
+          --paper: #1c1f28;
+          --paper-2: #232733;
+          --ink: #ece5d2;
+          --ink-soft: #b9b4a4;
+          --faint: #8d8a7c;
+          --rule: rgba(130, 155, 220, 0.16);
+          --margin-line: rgba(224, 110, 90, 0.40);
+          --accent: #e0785c;
+          --accent-ink: #1c1f28;
+          --highlight: rgba(245, 197, 66, 0.28);
+          --card: rgba(255, 255, 255, 0.04);
+          --border: rgba(236, 229, 210, 0.16);
+          --control-bg: rgba(28, 31, 40, 0.93);
+          --shadow: 0 18px 50px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+      }
 
-<section aria-labelledby="why-h">
-  <h2 id="why-h">بدخط، ولی نه الکی</h2>
-  <p class="sub">خراب کردن حروف آسان است. خراب کردنی که هنوز بشود خواندش، کار می‌برد.</p>
-  <div class="grid3">
-    <div class="card"><h3>حروف هنوز می‌چسبند</h3><p>لبه‌های اتصال حروف فارسی دست‌نخورده است. هزاران رشته را با فونت اصلی مقایسه کرده‌ام: همان گلیف‌ها، همان فاصله‌ها.</p></div>
-    <div class="card"><h3>تست خوانایی دارد</h3><p>هر حرف بعد از خراب شدن با شکل تمیزش مقایسه می‌شود. اگر نقطه‌ها به هم بخورند یا حرف عوض شود، کمتر خراب می‌شود.</p></div>
-    <div class="card"><h3>خودت تنظیمش کن</h3><p>یک محور متغیر، از دست‌خطِ تمیز تا بدخطِ وحشی. برای عنوان ۶۰، برای متن کوتاه ۲۰ تا ۳۰.</p></div>
-    <div class="card"><h3>وزن ۱۰۰ تا ۹۰۰</h3><p>یک فایل متغیر WOFF2، یا ۹ فایل ثابت. نسخه‌ی FaNum برای قیمت و جدول، نسخه‌ی NoEn اگر لاتین خودتان را دارید.</p></div>
-    <div class="card"><h3>رایگان و متن‌باز</h3><p>مجوز SIL OFL 1.1. توی محصول تجاری بگذار، تغییرش بده، فقط خودِ فونت را جدا نفروش.</p></div>
-    <div class="card"><h3>همه‌چیز تکرارپذیر است</h3><p>سورس و اسکریپت ساخت و تست‌ها داخل ریپو هستند. شدت بدخطی هم یک عدد در یک فایل است.</p></div>
-  </div>
-</section>
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        background: var(--desk);
+        color: var(--ink);
+        font-family: var(--ui);
+        line-height: 1.7;
+        padding: clamp(10px, 3vw, 36px) clamp(8px, 3vw, 36px);
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), clamp(10px, 3vw, 36px));
+      }
 
-<section id="mess" aria-labelledby="mess-h">
-  <h2 id="mess-h">محور شلختگی</h2>
-  <p class="sub"><code>font-variation-settings: 'MESS' 0..100</code></p>
-  <div class="card mess">
-    <div style="font-variation-settings:'MESS' 0"><small>MESS 0</small> نوشتن هنر است، بدخط یا خوشخط</div>
-    <div style="font-variation-settings:'MESS' 30"><small>MESS 30</small> نوشتن هنر است، بدخط یا خوشخط</div>
-    <div style="font-variation-settings:'MESS' 60"><small>MESS 60</small> نوشتن هنر است، بدخط یا خوشخط</div>
-    <div style="font-variation-settings:'MESS' 100"><small>MESS 100</small> نوشتن هنر است، بدخط یا خوشخط</div>
-  </div>
-</section>
+      /* ---------- the notebook sheet ---------- */
+      .sheet {
+        position: relative;
+        max-width: 1020px;
+        margin: 0 auto;
+        background:
+          repeating-linear-gradient(to bottom, transparent 0, transparent 35px, var(--rule) 35px, var(--rule) 36px),
+          linear-gradient(var(--paper), var(--paper));
+        background-position: 0 12px, 0 0;
+        border-radius: 6px 14px 14px 6px;
+        box-shadow: var(--shadow);
+        padding: clamp(22px, 5vw, 56px) clamp(20px, 5vw, 64px) clamp(28px, 5vw, 56px);
+        padding-inline-start: clamp(34px, 7vw, 84px);
+        overflow: hidden;
+      }
+      .sheet::before {
+        /* red margin line, on the start side (right, in RTL) */
+        content: "";
+        position: absolute;
+        top: 0; bottom: 0;
+        inset-inline-start: clamp(18px, 4vw, 48px);
+        width: 2px;
+        background: var(--margin-line);
+      }
+      .sheet::after {
+        /* punched holes */
+        content: "";
+        position: absolute;
+        top: 0; bottom: 0;
+        inset-inline-start: clamp(4px, 1.4vw, 16px);
+        width: 14px;
+        background-image: radial-gradient(circle at 50% 50%, var(--desk) 6px, rgba(0,0,0,0.14) 6.5px, transparent 7.5px);
+        background-size: 14px 180px;
+        background-position: 0 70px;
+        background-repeat: repeat-y;
+        opacity: 0.9;
+      }
 
-<section aria-labelledby="w-h">
-  <h2 id="w-h">وزن‌ها</h2>
-  <div class="card weights" id="weights"></div>
-</section>
+      .specimen {
+        font-family: "Badkhat", var(--ui);
+        font-variation-settings: "wght" var(--wght), "MESS" var(--mess);
+      }
 
-<section aria-labelledby="g-h">
-  <h2 id="g-h">حروف، ارقام، لاتین</h2>
-  <div class="card glyphs">
-    ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی<br>
-    ۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ، ؛ ؟ « »<br>
-    <span dir="ltr" lang="en">ABCDEFGHIJKLM NOPQRSTUVWXYZ abcdefghijklm nopqrstuvwxyz 0123456789 &amp; @ # ! ?</span>
-  </div>
-</section>
+      /* ---------- top strip ---------- */
+      .topstrip {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 16px;
+        font-size: 13px;
+        color: var(--ink-soft);
+      }
+      .topstrip .brand { font-weight: 700; color: var(--ink); letter-spacing: 0.01em; }
+      .topstrip .brand .latin { font-family: var(--mono); font-weight: 600; font-size: 12.5px; }
+      .topstrip .nav-links {
+        margin-inline-start: auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+      }
+      .topstrip .nav-links a {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--ink);
+        text-decoration: none;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 4px 14px;
+        background: var(--card);
+        transition: border-color 0.15s ease, color 0.15s ease;
+      }
+      .topstrip .nav-links a:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      .topstrip .nav-links a.dl {
+        background: var(--accent);
+        color: var(--accent-ink);
+        border-color: var(--accent);
+      }
+      .topstrip .nav-links a.dl:hover {
+        opacity: 0.92;
+        color: var(--accent-ink);
+      }
 
-<section aria-labelledby="ui-h">
-  <h2 id="ui-h">توی کار</h2>
-  <p class="sub">پوستر، اپ، پست، منو. (متن‌ها نمونه‌اند.)</p>
-  <div class="mock">
-    <div class="m poster"><small>POSTER</small><b>ببخشید،<br>دیر شد</b><p>نوشتن هنر است، چه بدخط چه خوش‌خط</p></div>
-    <div class="m phone"><small>APP · MESS 30</small>
-      <div class="scr" style="font-variation-settings:'MESS' 30"><h4>سلام!<br>اسمت چیه؟</h4><div class="pill">اسم کوچیکت…</div><div class="go">ادامه</div></div>
-      <small>۰۹:۴۱ · ۸۵٪</small></div>
-    <div class="m quote"><small>POST</small><b>اولین پیش‌نویس همیشه بدخط است.</b><small>پسر استیو</small></div>
-    <div class="m menu"><small>MENU · FaNum</small><div><h4>منوی امروز</h4><ul><li><span>چای گچی</span><span>۸۵٬۰۰۰</span></li><li><span>قهوه‌ی بد نبود</span><span>۱۲۰٬۰۰۰</span></li><li><span>کیک شب‌قبل</span><span>۹۵٬۰۰۰</span></li></ul></div><small>تومان</small></div>
-  </div>
-  <div class="card ui" style="margin-top:18px">
-    <button class="btn p" type="button">ثبت سفارش</button><span class="tag">جدید</span><span class="tag">تخفیف ویژه</span>
-    <span class="price">۱۲۸٬۵۰۰ تومان</span>
-  </div>
-</section>
+      /* ---------- hero ---------- */
+      .hero { padding: clamp(18px, 4vw, 40px) 0 6px; }
+      .hero-word {
+        margin: 0;
+        font-size: clamp(96px, 24vw, 230px);
+        line-height: 1.25;
+        font-weight: 400;
+      }
+      .hero-word .hl {
+        background: linear-gradient(transparent 62%, var(--highlight) 62%, var(--highlight) 92%, transparent 92%);
+        padding: 0 0.08em;
+      }
+      .hero-latin {
+        margin: -0.35em 0 0;
+        font-size: clamp(38px, 8vw, 72px);
+        line-height: 1.3;
+        color: var(--ink-soft);
+      }
+      .hero-latin .ver {
+        font-family: var(--mono);
+        font-size: 0.32em;
+        vertical-align: super;
+        color: var(--accent);
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+      .tagline {
+        margin: 14px 0 0;
+        font-size: clamp(20px, 3.4vw, 27px);
+        line-height: 1.9;
+        max-width: 34em;
+      }
+      .tagline-en {
+        margin: 2px 0 0;
+        font-size: 15px;
+        color: var(--ink-soft);
+        max-width: 40em;
+      }
+      .axis-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 18px;
+        font-family: var(--mono);
+        font-size: 12.5px;
+      }
+      .axis-chips span {
+        border: 1px solid var(--border);
+        background: var(--card);
+        border-radius: 8px;
+        padding: 4px 12px;
+        direction: ltr;
+      }
+      .axis-chips b { color: var(--accent); }
 
-<section id="use" aria-labelledby="u-h">
-  <h2 id="u-h">استفاده</h2>
-  <p class="sub">فایل‌ها داخل ریپو و Release هستند. روی سایت خودتان هاست کنید (<code>Webfonts/</code>).</p>
-  <div class="tabs" role="tablist" aria-label="روش استفاده">
-    <button class="chip" role="tab" aria-selected="true" data-tab="css">CSS</button>
-    <button class="chip" role="tab" aria-selected="false" data-tab="tw">Tailwind</button>
-    <button class="chip" role="tab" aria-selected="false" data-tab="npm">فایل‌ها</button>
-  </div>
-  <div class="snip" id="snip-css"><button class="chip" data-copy="snip-css">کپی</button><pre><code>&lt;link rel="stylesheet" href="/Webfonts/badkhat.css"&gt;
-&lt;!-- or straight from GitHub via jsDelivr (pin a tag in production):
-     https://cdn.jsdelivr.net/gh/Mmd32/badkhat@v1.000/Webfonts/badkhat.css --&gt;
+      /* ---------- control panel ---------- */
+      .controls {
+        position: sticky;
+        top: 10px;
+        z-index: 20;
+        margin: 30px 0 8px;
+        background: var(--control-bg);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1.5px solid var(--ink);
+        border-radius: 14px;
+        box-shadow: 4px 4px 0 var(--ink);
+        padding: 16px 18px 14px;
+      }
+      .controls-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 4px 14px;
+        margin-bottom: 6px;
+      }
+      .controls-head h2 {
+        margin: 0;
+        font-size: 19px;
+        line-height: 1.5;
+      }
+      .controls-head .hint { font-size: 12.5px; color: var(--ink-soft); }
+      .slider-grid {
+        display: grid;
+        grid-template-columns: 1.35fr 1fr 0.85fr;
+        gap: 6px 26px;
+      }
+      @media (max-width: 720px) {
+        .slider-grid { grid-template-columns: 1fr; }
+      }
+      .slider-row label {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        font-size: 13.5px;
+        font-weight: 700;
+        padding-top: 8px;
+      }
+      .slider-row label .axis-name { font-family: var(--mono); font-size: 12px; color: var(--accent); direction: ltr; }
+      .slider-row output {
+        font-family: var(--mono);
+        font-size: 15px;
+        font-weight: 700;
+        min-width: 3ch;
+        text-align: center;
+        background: var(--paper-2);
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        padding: 0 8px;
+        direction: ltr;
+      }
+      .slider-row input[type="range"] {
+        width: 100%;
+        height: 40px;
+        margin: 0;
+        direction: ltr;
+        -webkit-appearance: none;
+        appearance: none;
+        background: transparent;
+        cursor: pointer;
+      }
+      .slider-row input[type="range"]::-webkit-slider-runnable-track {
+        height: 6px;
+        border-radius: 3px;
+        background: linear-gradient(to right, var(--accent) var(--fill, 60%), var(--border) var(--fill, 60%));
+      }
+      .slider-row input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 28px; height: 28px;
+        margin-top: -11px;
+        border-radius: 50%;
+        background: var(--paper);
+        border: 2.5px solid var(--ink);
+        box-shadow: 2px 2px 0 var(--ink);
+      }
+      .slider-row input[type="range"]::-moz-range-track {
+        height: 6px;
+        border-radius: 3px;
+        background: var(--border);
+      }
+      .slider-row input[type="range"]::-moz-range-progress {
+        height: 6px;
+        border-radius: 3px;
+        background: var(--accent);
+      }
+      .slider-row input[type="range"]::-moz-range-thumb {
+        width: 23px; height: 23px;
+        border-radius: 50%;
+        background: var(--paper);
+        border: 2.5px solid var(--ink);
+        box-shadow: 2px 2px 0 var(--ink);
+      }
+      .slider-scale {
+        display: flex;
+        justify-content: space-between;
+        font-size: 11.5px;
+        color: var(--faint);
+        margin-top: -4px;
+        direction: ltr;
+      }
+      .slider-scale .fa { direction: rtl; }
+      .preset-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+        align-items: center;
+      }
+      .preset-row button {
+        font-family: var(--ui);
+        font-size: 13.5px;
+        font-weight: 700;
+        min-height: 40px;
+        padding: 6px 18px;
+        border-radius: 999px;
+        border: 1.5px solid var(--ink);
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+      }
+      .preset-row button:hover { background: var(--paper-2); }
+      .preset-row button[aria-pressed="true"] {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .preset-row button .num { font-family: var(--mono); font-weight: 600; font-size: 12px; opacity: 0.75; }
+      .preset-row .play-btn { margin-inline-start: auto; border-style: dashed; }
+      .css-line {
+        margin-top: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        direction: ltr;
+        text-align: left;
+      }
+      .css-line code {
+        font-family: var(--mono);
+        font-size: 12.5px;
+        background: var(--paper-2);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 6px 12px;
+        overflow-wrap: anywhere;
+      }
+      .css-line button {
+        font-family: var(--ui);
+        font-size: 12.5px;
+        font-weight: 700;
+        min-height: 36px;
+        padding: 4px 14px;
+        border-radius: 8px;
+        border: 1.5px solid var(--ink);
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+      }
+      .css-line button:hover { background: var(--paper-2); }
 
-body  { font-family: var(--font-badkhat), system-ui, sans-serif; }
-.text { font-variation-settings: 'MESS' 25; }   /* neater, for longer text */
-.wild { font-variation-settings: 'MESS' 100; }
-.price { font-family: var(--font-badkhat-fanum); } /* 0-9 shown as ۰-۹ */</code></pre></div>
-  <div class="snip" id="snip-tw" hidden><button class="chip" data-copy="snip-tw">کپی</button><pre><code>/* tailwind.config.js */
-theme: { extend: { fontFamily: { badkhat: ['Badkhat', 'system-ui', 'sans-serif'] } } }
+      /* ---------- sections ---------- */
+      section { margin-top: clamp(38px, 6vw, 62px); }
+      .sec-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 2px 16px;
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 6px;
+        margin-bottom: 20px;
+      }
+      .sec-head h2 {
+        margin: 0;
+        font-size: clamp(24px, 4vw, 32px);
+        line-height: 1.6;
+        font-weight: 400;
+      }
+      .sec-head .en {
+        font-family: var(--mono);
+        font-size: 12px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--faint);
+        direction: ltr;
+      }
+      .sec-note { font-size: 14px; color: var(--ink-soft); margin: -8px 0 18px; max-width: 46em; }
 
-&lt;h1 class="font-badkhat font-black [font-variation-settings:'MESS'_60]"&gt;بدخط&lt;/h1&gt;</code></pre></div>
-  <div class="card" id="snip-npm" hidden>
-    <table>
-      <tr><th>نیاز</th><th>فایل</th></tr>
-      <tr><td>سایت و وب‌اپ</td><td><code>Webfonts/badkhat.css</code> + <code>Webfonts/fonts/*.woff2</code></td></tr>
-      <tr><td>طراحی و اپ دسکتاپ</td><td><code>fonts/Main/Badkhat/TTF/*.ttf</code> (۹ وزن)</td></tr>
-      <tr><td>یک فایل برای همه چیز</td><td><code>fonts/Main/Badkhat/Variable/Badkhat[MESS,wght].ttf</code></td></tr>
-      <tr><td>ارقام لاتین با نمایش فارسی</td><td>خانواده‌ی <code>Badkhat FaNum</code></td></tr>
-      <tr><td>فقط فارسی (لاتین خودتان را دارید)</td><td>خانواده‌ی <code>Badkhat NoEn</code></td></tr>
-    </table>
-  </div>
-</section>
+      /* type tester */
+      .tester {
+        border: 1.5px dashed var(--ink-soft);
+        border-radius: 14px;
+        padding: 10px 20px 16px;
+        background: var(--card);
+      }
+      .tester [contenteditable] {
+        outline: none;
+        min-height: 1.6em;
+        font-size: var(--tester-size);
+        line-height: 1.75;
+        overflow-wrap: anywhere;
+        caret-color: var(--accent);
+      }
+      .tester [contenteditable]:focus { background: linear-gradient(transparent 78%, var(--highlight) 78%); }
+      .tester .tester-latin { border-top: 1px dashed var(--border); margin-top: 8px; padding-top: 8px; }
+      .tester-label {
+        font-size: 12px;
+        color: var(--faint);
+        margin-top: 10px;
+      }
 
-<section id="faq" aria-labelledby="f-h">
-  <h2 id="f-h">سؤال‌ها</h2>
-  <details><summary>برای متن بلند خوب است؟</summary><p>نه به‌عنوان پیش‌فرض. بدخط یک فونت نمایشی است: عنوان، دکمه، لوگو، پوستر، متن کوتاه. اگر متن بلندتری دارید، <code>MESS</code> را روی ۲۰ تا ۳۰ بگذارید و سایز ۱۶ به بالا. زیر ۱۴ پیکسل پیشنهاد نمی‌شود.</p></details>
-  <details><summary>می‌شود در محصول تجاری استفاده کرد؟</summary><p>بله. مجوز SIL OFL 1.1 است: استفاده، جاسازی و تغییر آزاد است، حتی تجاری. فقط خودِ فونت را به‌تنهایی نفروشید و فایل <code>OFL.txt</code> را با نسخه‌های بازتوزیع‌شده نگه دارید.</p></details>
-  <details><summary>از کجا آمده؟</summary><p>مشتق از <a href="https://github.com/dastyar-io/dastkhat-font" rel="noopener">دستخط</a> (دست‌یار)، که خودش مشتق از <a href="https://github.com/rastikerdar/vazirmatn" rel="noopener">وزیرمتن</a> (صابر راستی‌کردار) است. گلیف‌های لاتین از Roboto می‌آیند. همه‌ی اعتبارها در ریپو ثبت شده است.</p></details>
-  <details><summary>هر حرف همیشه یک شکل دارد؟</summary><p>بله. شکل‌های جایگزین متناوب (calt) هنوز ندارد، پس دو «ب» پشت‌سرهم دقیقاً مثل هم‌اند. روی لیست کارهای بعدی است.</p></details>
-  <details><summary>روی همه‌ی مرورگرها کار می‌کند؟</summary><p>فونت متغیر روی مرورگرهای امروزی کار می‌کند. فایل‌های ثابت (۹ وزن) برای جاهایی که محور متغیر پشتیبانی نمی‌شود هستند، ولی با شلختگی ۶۰ ثابت.</p></details>
-</section>
+      /* MESS three stops */
+      .mess-stops {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+      @media (max-width: 640px) {
+        .mess-stops { grid-template-columns: 1fr; }
+      }
+      .mess-stop {
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        background: var(--card);
+        padding: 14px 18px 10px;
+        text-align: center;
+      }
+      .mess-stop .stop-word {
+        font-family: "Badkhat", var(--ui);
+        font-size: clamp(52px, 9vw, 76px);
+        line-height: 1.5;
+      }
+      .mess-stop .stop-latin {
+        font-family: "Badkhat", var(--ui);
+        font-size: 26px;
+        line-height: 1.5;
+        color: var(--ink-soft);
+        direction: ltr;
+      }
+      .mess-stop figcaption {
+        font-size: 13px;
+        font-weight: 700;
+        margin-top: 6px;
+      }
+      .mess-stop figcaption .num { font-family: var(--mono); color: var(--accent); direction: ltr; display: inline-block; }
+      .mess-stop figcaption .desc { display: block; font-weight: 400; color: var(--ink-soft); font-size: 12.5px; }
+      figure.mess-stop { margin: 0; }
 
-<footer>
-  <span>ساخته‌ی <strong>پسر استیو</strong> · نسخه‌ی ۱٫۰۰۰</span>
-  <a href="https://github.com/Mmd32/badkhat" rel="noopener">GitHub</a>
-  <a href="OFL.txt">مجوز OFL 1.1</a>
-  <a href="THIRD-PARTY-NOTICES.txt">اعتبارها</a>
-  <a href="Demos/index.html">دموی کامل</a>
-</footer>
-</div>
+      /* size ladder */
+      .ladder { display: grid; gap: 4px; }
+      .ladder-row {
+        display: grid;
+        grid-template-columns: 52px 1fr;
+        gap: 14px;
+        align-items: baseline;
+        padding: 8px 0;
+        border-bottom: 1px dotted var(--border);
+      }
+      .ladder-row:last-child { border-bottom: none; }
+      .ladder-row .px {
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--faint);
+        direction: ltr;
+        text-align: left;
+        white-space: nowrap;
+      }
+      .ladder-row p { margin: 0; line-height: 1.85; overflow-wrap: anywhere; }
+      .s72 { font-size: clamp(44px, 9vw, 72px); line-height: 1.6 !important; }
+      .s48 { font-size: clamp(34px, 6.5vw, 48px); line-height: 1.65 !important; }
+      .s32 { font-size: 32px; }
+      .s24 { font-size: 24px; }
+      .s18 { font-size: 18px; }
+      .s14 { font-size: 14px; }
 
-<script>
-  const $ = (id) => document.getElementById(id);
-  const t = $('t'), w = $('w'), s = $('s'), m = $('m');
-  const upd = () => {
-    t.style.fontWeight = w.value; t.style.fontSize = s.value + 'px';
-    t.style.fontVariationSettings = "'MESS' " + m.value;
-    $('wo').textContent = w.value; $('so').textContent = s.value; $('mo').textContent = m.value;
-    document.querySelectorAll('.presets .chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.m === m.value)));
-  };
-  w.oninput = s.oninput = m.oninput = upd; upd();
-  document.querySelectorAll('.presets .chip').forEach(c => c.onclick = () => { m.value = c.dataset.m; upd(); });
-  const names = {100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold',900:'Black'};
-  $('weights').innerHTML = Object.entries(names).map(([k, n]) => `<div style="font-weight:${k}"><small>${k} ${n}</small>بدخط نوشتن هنر است</div>`).join('');
-  document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
-    document.querySelectorAll('[data-tab]').forEach(x => x.setAttribute('aria-selected', String(x === b)));
-    ['css', 'tw', 'npm'].forEach(k => $('snip-' + k).hidden = k !== b.dataset.tab);
-  });
-  document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => {
-    try { await navigator.clipboard.writeText($(b.dataset.copy).querySelector('code').textContent); b.textContent = 'کپی شد'; setTimeout(() => b.textContent = 'کپی', 1500); }
-    catch (e) { b.textContent = 'انتخاب کن و کپی کن'; }
-  });
-</script>
-</body>
+      .charset {
+        font-size: clamp(30px, 5.5vw, 44px);
+        line-height: 2;
+        margin: 0;
+        overflow-wrap: anywhere;
+      }
+      .charset-label {
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--faint);
+        margin: 22px 0 2px;
+      }
+      .digits { font-size: clamp(36px, 7vw, 56px); line-height: 1.7; margin: 0; letter-spacing: 0.06em; }
+      .ltr { direction: ltr; text-align: left; }
+      .ltr .ladder-row { grid-template-columns: 1fr 52px; }
+      .ltr .ladder-row .px { text-align: right; order: 2; }
+
+      /* weight ramp */
+      .weights { display: grid; gap: 2px; }
+      .weight-row {
+        display: grid;
+        grid-template-columns: 118px 1fr;
+        gap: 16px;
+        align-items: baseline;
+        padding: 6px 0;
+        border-bottom: 1px dotted var(--border);
+      }
+      .weight-row:last-child { border-bottom: none; }
+      .weight-row .w-label { font-size: 12.5px; color: var(--ink-soft); white-space: nowrap; }
+      .weight-row .w-label .num { font-family: var(--mono); color: var(--accent); font-weight: 700; direction: ltr; display: inline-block; min-width: 3ch; }
+      .weight-row p {
+        margin: 0;
+        font-family: "Badkhat", var(--ui);
+        font-size: clamp(28px, 5.5vw, 42px);
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 560px) {
+        .weight-row { grid-template-columns: 86px 1fr; gap: 10px; }
+        .ladder-row { grid-template-columns: 44px 1fr; gap: 10px; }
+        .ltr .ladder-row { grid-template-columns: 1fr 44px; }
+      }
+
+      /* notebook note */
+      .note-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      @media (max-width: 680px) {
+        .note-grid { grid-template-columns: 1fr; }
+      }
+      .note-card {
+        border: 1px solid var(--border);
+        border-radius: 4px 14px 14px 4px;
+        background: var(--card);
+        padding: 18px 22px;
+        box-shadow: 3px 3px 0 var(--border);
+      }
+      .note-card.ltr { border-radius: 14px 4px 4px 14px; box-shadow: -3px 3px 0 var(--border); }
+      .note-card h3 {
+        margin: 0 0 8px;
+        font-weight: 400;
+        font-size: 30px;
+        line-height: 1.6;
+      }
+      .note-card ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        font-size: 24px;
+        line-height: 2.05;
+      }
+      .note-card li::before {
+        content: "— ";
+        color: var(--accent);
+      }
+      .note-card li.done { text-decoration: line-through; text-decoration-color: var(--accent); text-decoration-thickness: 2px; opacity: 0.65; }
+      .note-card p { margin: 0; font-size: 24px; line-height: 2.05; }
+
+      /* specs + license */
+      .spec-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+      .spec-table th, .spec-table td {
+        text-align: start;
+        padding: 10px 6px;
+        border-bottom: 1px dotted var(--border);
+        vertical-align: top;
+      }
+      .spec-table th { font-weight: 700; width: 34%; color: var(--ink-soft); }
+      .spec-table td .mono { font-family: var(--mono); font-size: 13px; direction: ltr; display: inline-block; }
+      footer {
+        margin-top: clamp(42px, 6vw, 64px);
+        border-top: 2px solid var(--ink);
+        padding-top: 18px;
+        font-size: 13.5px;
+        color: var(--ink-soft);
+      }
+      footer .license { direction: ltr; text-align: left; line-height: 1.8; }
+      footer .license b { color: var(--ink); }
+      footer a { color: var(--accent); font-weight: 700; }
+      footer .colophon { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: space-between; }
+      footer .signoff {
+        font-size: 30px;
+        line-height: 1.6;
+        color: var(--ink);
+        transform: rotate(-1.5deg);
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="sheet">
+      <div class="topstrip">
+        <span class="brand">فونت بدخط <span class="latin">BADKHAT · v1.000</span></span>
+        <nav class="nav-links" aria-label="لینک‌های اصلی">
+          <a class="dl" href="https://github.com/Mmd32/badkhat/releases/latest" rel="noopener">دانلود فونت</a>
+          <a href="https://github.com/Mmd32/badkhat" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+
+      <header class="hero">
+        <h1 class="hero-word specimen"><span class="hl">بدخط</span></h1>
+        <p class="hero-latin specimen" dir="ltr">Badkhat <span class="ver">v1.000</span></p>
+        <p class="tagline specimen">نوشتن هنر است، چه خوش‌خط چه بدخط</p>
+        <p class="tagline-en" dir="ltr" style="text-align:left">
+          Writing is an art — neat or messy. A free, open-source Persian + Latin variable font
+          with a messiness dial. Slide <b>MESS</b> from clean handwriting to full notebook chaos — every sample on this page follows.
+        </p>
+        <div class="axis-chips" aria-label="محورهای فونت">
+          <span><b>wght</b> 100–900</span>
+          <span><b>MESS</b> 0–100 · default 60</span>
+          <span>Persian / Arabic + Latin</span>
+          <span>Variable WOFF2</span>
+        </div>
+      </header>
+
+      <!-- ============ controls ============ -->
+      <div class="controls" id="controls">
+        <div class="controls-head">
+          <h2 class="specimen" style="font-size:26px">دستت رو بذار روی شلختگی</h2>
+          <span class="hint">اسلایدرها روی همه‌ی نمونه‌های صفحه اثر می‌ذارن · Controls drive every sample below</span>
+        </div>
+        <div class="slider-grid">
+          <div class="slider-row">
+            <label for="messRange">
+              <span>شلختگی <span class="axis-name">MESS</span></span>
+              <output id="messOut" for="messRange">60</output>
+            </label>
+            <input type="range" id="messRange" min="0" max="100" step="1" value="60"
+                   aria-label="شلختگی، محور MESS از ۰ تا ۱۰۰" />
+            <div class="slider-scale"><span>0 · <span class="fa">تمیز</span></span><span>60 · <span class="fa">پیش‌فرض</span></span><span>100 · <span class="fa">وحشی</span></span></div>
+          </div>
+          <div class="slider-row">
+            <label for="wghtRange">
+              <span>ضخامت <span class="axis-name">wght</span></span>
+              <output id="wghtOut" for="wghtRange">400</output>
+            </label>
+            <input type="range" id="wghtRange" min="100" max="900" step="10" value="400"
+                   aria-label="ضخامت، محور wght از ۱۰۰ تا ۹۰۰" />
+            <div class="slider-scale"><span>100 · Thin</span><span>900 · Black</span></div>
+          </div>
+          <div class="slider-row">
+            <label for="sizeRange">
+              <span>اندازه‌ی تست <span class="axis-name">size</span></span>
+              <output id="sizeOut" for="sizeRange">44</output>
+            </label>
+            <input type="range" id="sizeRange" min="20" max="96" step="2" value="44"
+                   aria-label="اندازه‌ی متن تست" />
+            <div class="slider-scale"><span>20px</span><span>96px</span></div>
+          </div>
+        </div>
+        <div class="preset-row" role="group" aria-label="حالت‌های آماده‌ی شلختگی">
+          <button type="button" data-mess="0" aria-pressed="false">تمیز <span class="num">MESS 0</span></button>
+          <button type="button" data-mess="60" aria-pressed="true">پیش‌فرض <span class="num">MESS 60</span></button>
+          <button type="button" data-mess="100" aria-pressed="false">وحشی <span class="num">MESS 100</span></button>
+          <button type="button" class="play-btn" id="playMess">▶ پخش شلختگی</button>
+        </div>
+        <div class="css-line">
+          <code id="cssSnippet">font-variation-settings: "wght" 400, "MESS" 60;</code>
+          <button type="button" id="copyCss">Copy CSS</button>
+          <span id="copyMsg" role="status" aria-live="polite" style="font-size:12.5px;color:var(--accent);font-weight:700"></span>
+        </div>
+      </div>
+
+      <!-- ============ type tester ============ -->
+      <section aria-labelledby="tester-h">
+        <div class="sec-head">
+          <h2 id="tester-h" class="specimen">خودت بنویس</h2>
+          <span class="en">Type tester</span>
+        </div>
+        <div class="tester">
+          <div class="specimen" contenteditable="true" role="textbox" aria-label="متن تست فارسی — قابل ویرایش"
+               spellcheck="false">اینجا هرچی دلت می‌خواد بنویس…</div>
+          <div class="specimen tester-latin ltr" contenteditable="true" role="textbox"
+               aria-label="Latin type tester — editable" spellcheck="false">Type something messy here…</div>
+        </div>
+        <p class="tester-label">روی متن کلیک کن و بنویس؛ شلختگی و ضخامت از پنل بالا میاد.</p>
+      </section>
+
+      <!-- ============ MESS stops ============ -->
+      <section aria-labelledby="mess-h">
+        <div class="sec-head">
+          <h2 id="mess-h" class="specimen">یک کلمه، سه درجه شلختگی</h2>
+          <span class="en">The MESS axis</span>
+        </div>
+        <p class="sec-note">
+          محور <bdi dir="ltr">MESS</bdi> دست‌خط رو از مرتب تا کاملاً شلخته می‌بره، بدون اینکه خوانایی از بین بره.
+          این سه‌تا ثابت‌اند تا مقایسه‌شون کنی؛ بقیه‌ی صفحه با اسلایدر حرکت می‌کنه.
+        </p>
+        <div class="mess-stops">
+          <figure class="mess-stop">
+            <div class="stop-word" style="font-variation-settings:'wght' 400,'MESS' 0">بدخط</div>
+            <div class="stop-latin" style="font-variation-settings:'wght' 400,'MESS' 0">Badkhat</div>
+            <figcaption>تمیز <span class="num">MESS 0</span><span class="desc">دست‌خط مرتبِ روز اول مدرسه</span></figcaption>
+          </figure>
+          <figure class="mess-stop">
+            <div class="stop-word" style="font-variation-settings:'wght' 400,'MESS' 60">بدخط</div>
+            <div class="stop-latin" style="font-variation-settings:'wght' 400,'MESS' 60">Badkhat</div>
+            <figcaption>پیش‌فرض <span class="num">MESS 60</span><span class="desc">شلختگیِ طبیعیِ دفتر یادداشت</span></figcaption>
+          </figure>
+          <figure class="mess-stop">
+            <div class="stop-word" style="font-variation-settings:'wght' 400,'MESS' 100">بدخط</div>
+            <div class="stop-latin" style="font-variation-settings:'wght' 400,'MESS' 100">Badkhat</div>
+            <figcaption>وحشی <span class="num">MESS 100</span><span class="desc">نوشتن توی اتوبوس، روی دست‌انداز</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ Persian ============ -->
+      <section aria-labelledby="fa-h">
+        <div class="sec-head">
+          <h2 id="fa-h" class="specimen">فارسی</h2>
+          <span class="en">Persian · RTL</span>
+        </div>
+        <div class="ladder specimen">
+          <div class="ladder-row"><span class="px">72px</span><p class="s72">چو ایران نباشد، تن من مباد</p></div>
+          <div class="ladder-row"><span class="px">48px</span><p class="s48">دست‌خط آدم‌ها مثل صدایشان است</p></div>
+          <div class="ladder-row"><span class="px">32px</span><p class="s32">هیچ دوتایی دقیقاً شبیه هم نیستند؛ یکی کج می‌نویسد، یکی ریز، یکی با عجله.</p></div>
+          <div class="ladder-row"><span class="px">24px</span><p class="s24">امروز هوا خوب بود؛ رفتم دویدم، قهوه خوردم و یک صفحه‌ی کامل، بدخط نوشتم. ژاله گفت: «چقدر قشنگه!» و گچ را گذاشت روی تخته.</p></div>
+          <div class="ladder-row"><span class="px">18px</span><p class="s18">ثریا و صبا خطاط‌های شهرند؛ عطر غزل‌های حافظ را با فونت تازه می‌نویسند، ظریف و ضخیم، گاهی هم با عجله و شلخته — درست مثل خود زندگی.</p></div>
+          <div class="ladder-row"><span class="px">14px</span><p class="s14">در اندازه‌های ریز هم خواناست: یادداشت حاشیه‌ی کتاب، زیرنویس عکس، یا آن جمله‌ای که آخر دفتر، یواشکی برای خودت می‌نویسی.</p></div>
+        </div>
+
+        <p class="charset-label">حروف · Alphabet</p>
+        <p class="charset specimen">ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی</p>
+        <p class="charset-label">اعداد فارسی · Persian digits</p>
+        <p class="digits specimen">۰۱۲۳۴۵۶۷۸۹</p>
+        <p class="charset-label">نشانه‌ها · Punctuation</p>
+        <p class="charset specimen" style="font-size:clamp(26px,5vw,38px)">؟ ! ، ؛ : «بدخط» (پرانتز) — سه‌نقطه… ٪</p>
+      </section>
+
+      <!-- ============ Latin ============ -->
+      <section aria-labelledby="en-h" class="ltr">
+        <div class="sec-head" dir="ltr">
+          <h2 id="en-h" class="specimen" style="font-size:clamp(30px,5vw,40px)">Latin</h2>
+          <span class="en">AaBbCc · LTR</span>
+        </div>
+        <div class="ladder specimen">
+          <div class="ladder-row"><span class="px">72px</span><p class="s72">Messy, on purpose.</p></div>
+          <div class="ladder-row"><span class="px">48px</span><p class="s48">The quick brown fox jumps</p></div>
+          <div class="ladder-row"><span class="px">32px</span><p class="s32">over the lazy dog — then writes it all down, badly.</p></div>
+          <div class="ladder-row"><span class="px">24px</span><p class="s24">Good handwriting is a skill. Bad handwriting is a personality. Badkhat lets you dial in exactly how much personality you want.</p></div>
+          <div class="ladder-row"><span class="px">18px</span><p class="s18">Pack my box with five dozen liquor jugs, a notebook, two pens, and one very patient reader.</p></div>
+          <div class="ladder-row"><span class="px">14px</span><p class="s14">Small sizes stay legible: margin notes, captions, and the sentence you scribble for yourself at the back of the notebook.</p></div>
+        </div>
+
+        <p class="charset-label">Uppercase</p>
+        <p class="charset specimen">ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+        <p class="charset-label">Lowercase</p>
+        <p class="charset specimen">abcdefghijklmnopqrstuvwxyz</p>
+        <p class="charset-label">Digits &amp; punctuation</p>
+        <p class="digits specimen">0123456789</p>
+        <p class="charset specimen" style="font-size:clamp(26px,5vw,38px)">?!.,;:'&quot;“Badkhat” (parens) — ellipsis… &amp; @ # %</p>
+      </section>
+
+      <!-- ============ weights ============ -->
+      <section aria-labelledby="w-h">
+        <div class="sec-head">
+          <h2 id="w-h" class="specimen">نه درجه ضخامت</h2>
+          <span class="en">Weight axis · wght 100–900</span>
+        </div>
+        <p class="sec-note">ضخامت هر ردیف ثابت است؛ شلختگی‌اش از اسلایدر <bdi dir="ltr">MESS</bdi> می‌آید.</p>
+        <div class="weights" id="weights"></div>
+      </section>
+
+      <!-- ============ in use ============ -->
+      <section aria-labelledby="use-h">
+        <div class="sec-head">
+          <h2 id="use-h" class="specimen">توی دفتر</h2>
+          <span class="en">In use</span>
+        </div>
+        <div class="note-grid">
+          <div class="note-card specimen">
+            <h3>کارهای امروز</h3>
+            <ul>
+              <li class="done">دویدن صبحگاهی — ۱۰ کیلومتر</li>
+              <li class="done">قهوه‌ی آمریکانو</li>
+              <li>تموم کردن نسخه‌ی ۱٫۰۰۰ بدخط</li>
+              <li>یه صفحه‌ی کامل، بدون پاک‌کن</li>
+              <li>زنگ بزنم به مامان</li>
+            </ul>
+          </div>
+          <div class="note-card ltr specimen">
+            <h3>Dear notebook,</h3>
+            <p>
+              Today I wrote everything by hand and crossed out half of it.
+              The messy half was the honest half. Keep it that way.
+            </p>
+            <p style="margin-top:10px">— M.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ specs ============ -->
+      <section aria-labelledby="spec-h">
+        <div class="sec-head">
+          <h2 id="spec-h" class="specimen">مشخصات</h2>
+          <span class="en">Specifications</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>نام و نسخه</th><td>بدخط · <span class="mono">Badkhat v1.000</span></td></tr>
+          <tr><th>محور شلختگی</th><td><span class="mono">MESS</span> از ۰ (تمیز) تا ۱۰۰ (وحشی) — پیش‌فرض ۶۰</td></tr>
+          <tr><th>محور ضخامت</th><td><span class="mono">wght</span> از ۱۰۰ تا ۹۰۰ — پیش‌فرض ۴۰۰، نه نمونه‌ی نام‌دار</td></tr>
+          <tr><th>خط‌ها</th><td>فارسی / عربی و لاتین · <span class="mono">Persian/Arabic + Latin</span></td></tr>
+          <tr><th>گلیف‌ها</th><td>۸۷۰ گلیف · <span class="mono">870 glyphs</span></td></tr>
+          <tr><th>قالب</th><td>فونت متغیر · <span class="mono">Variable font (WOFF2)</span></td></tr>
+          <tr><th>مجوز</th><td>آزاد و متن‌باز · <span class="mono">SIL Open Font License 1.1</span></td></tr>
+        </table>
+      </section>
+
+      <footer>
+        <p class="license">
+          <b>Badkhat v1.000 — SIL Open Font License 1.1.</b>
+          Derived from Dastkhat, which is derived from Vazirmatn by Saber Rastikerdar.
+          License text and FAQ: <a href="https://openfontlicense.org" target="_blank" rel="noopener">openfontlicense.org</a>
+        </p>
+        <div class="colophon">
+          <span>ساخته‌ی <strong>پسر استیو</strong> · <a href="https://github.com/Mmd32/badkhat" rel="noopener">GitHub</a> · <a href="OFL.txt">OFL 1.1</a> · <a href="THIRD-PARTY-NOTICES.txt">اعتبارها</a></span>
+          <span class="signoff specimen">بدخط، ولی از ته دل.</span>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var messRange = document.getElementById("messRange");
+        var wghtRange = document.getElementById("wghtRange");
+        var sizeRange = document.getElementById("sizeRange");
+        var messOut = document.getElementById("messOut");
+        var wghtOut = document.getElementById("wghtOut");
+        var sizeOut = document.getElementById("sizeOut");
+        var cssSnippet = document.getElementById("cssSnippet");
+        var presetBtns = Array.prototype.slice.call(document.querySelectorAll("[data-mess]"));
+
+        function fill(range) {
+          var pct = ((range.value - range.min) / (range.max - range.min)) * 100;
+          range.style.setProperty("--fill", pct + "%");
+        }
+
+        function apply() {
+          var mess = Number(messRange.value);
+          var wght = Number(wghtRange.value);
+          root.style.setProperty("--mess", mess);
+          root.style.setProperty("--wght", wght);
+          root.style.setProperty("--tester-size", sizeRange.value + "px");
+          messOut.textContent = mess;
+          wghtOut.textContent = wght;
+          sizeOut.textContent = sizeRange.value;
+          cssSnippet.textContent =
+            'font-variation-settings: "wght" ' + wght + ', "MESS" ' + mess + ";";
+          presetBtns.forEach(function (b) {
+            b.setAttribute("aria-pressed", String(Number(b.dataset.mess) === mess));
+          });
+          fill(messRange); fill(wghtRange); fill(sizeRange);
+          if (typeof applyWeightMess === "function" && document.getElementById("weights").children.length) {
+            applyWeightMess();
+          }
+        }
+
+        [messRange, wghtRange, sizeRange].forEach(function (r) {
+          r.addEventListener("input", apply);
+        });
+
+        presetBtns.forEach(function (b) {
+          b.addEventListener("click", function () {
+            messRange.value = b.dataset.mess;
+            apply();
+          });
+        });
+
+        /* Play: sweep MESS 0 -> 100 -> back to where it started. */
+        var playBtn = document.getElementById("playMess");
+        var playing = false;
+        playBtn.addEventListener("click", function () {
+          if (playing) return;
+          var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          if (reduce) {
+            messRange.value = Number(messRange.value) >= 100 ? 0 : 100;
+            apply();
+            return;
+          }
+          playing = true;
+          playBtn.textContent = "…در حال شلخته‌شدن";
+          var startVal = Number(messRange.value);
+          var t0 = null, DUR = 2600;
+          function frame(t) {
+            if (!t0) t0 = t;
+            var p = Math.min((t - t0) / DUR, 1);
+            /* 0 -> 100 in first 55%, then ease back to start */
+            var v;
+            if (p < 0.55) {
+              var q = p / 0.55;
+              v = q * q * (3 - 2 * q) * 100;
+            } else {
+              var q2 = (p - 0.55) / 0.45;
+              var e = q2 * q2 * (3 - 2 * q2);
+              v = 100 + (startVal - 100) * e;
+            }
+            messRange.value = Math.round(v);
+            apply();
+            if (p < 1) {
+              requestAnimationFrame(frame);
+            } else {
+              messRange.value = startVal;
+              apply();
+              playing = false;
+              playBtn.textContent = "▶ پخش شلختگی";
+            }
+          }
+          requestAnimationFrame(frame);
+        });
+
+        /* Copy CSS snippet */
+        var copyBtn = document.getElementById("copyCss");
+        var copyMsg = document.getElementById("copyMsg");
+        copyBtn.addEventListener("click", function () {
+          var text = cssSnippet.textContent;
+          function done(ok) {
+            copyMsg.textContent = ok ? "Copied ✓" : text;
+            setTimeout(function () { copyMsg.textContent = ""; }, 2200);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+          } else {
+            done(false);
+          }
+        });
+
+        /* Weight ramp rows: fixed wght per row, MESS follows the slider. */
+        var weights = [
+          [100, "Thin", "نازک"], [200, "ExtraLight", "خیلی سبک"], [300, "Light", "سبک"],
+          [400, "Regular", "معمولی"], [500, "Medium", "متوسط"], [600, "SemiBold", "نیمه‌ضخیم"],
+          [700, "Bold", "ضخیم"], [800, "ExtraBold", "خیلی ضخیم"], [900, "Black", "سیاه"]
+        ];
+        var host = document.getElementById("weights");
+        weights.forEach(function (w) {
+          var row = document.createElement("div");
+          row.className = "weight-row";
+          var label = document.createElement("span");
+          label.className = "w-label";
+          label.innerHTML = '<span class="num">' + w[0] + "</span> " + w[2];
+          var p = document.createElement("p");
+          p.className = "weight-sample";
+          p.dataset.wght = w[0];
+          p.textContent = "بدخط Badkhat";
+          row.appendChild(label);
+          row.appendChild(p);
+          host.appendChild(row);
+        });
+        function applyWeightMess() {
+          var mess = Number(messRange.value);
+          host.querySelectorAll(".weight-sample").forEach(function (p) {
+            p.style.fontVariationSettings = '"wght" ' + p.dataset.wght + ', "MESS" ' + mess;
+          });
+        }
+        messRange.addEventListener("input", applyWeightMess);
+        presetBtns.forEach(function (b) { b.addEventListener("click", applyWeightMess); });
+
+        apply();
+        applyWeightMess();
+      })();
+    </script>
+  </body>
 </html>
