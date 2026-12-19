@@ -731,64 +731,17 @@
       .intro-overlay.is-hl .intro-hl::after {
         transform: scaleX(1);
       }
-      .intro-pen {
-        position: absolute;
-        top: 50%;
-        right: 0;
-        width: 22px;
-        height: 22px;
-        margin-top: -18px;
-        margin-right: -3px;
-        color: var(--accent);
-        opacity: 0;
-        pointer-events: none;
-        will-change: right, opacity, transform;
-        filter: drop-shadow(0 2px 3px rgba(34, 48, 94, 0.18));
-      }
-      .intro-pen svg {
-        display: block;
-        width: 100%;
-        height: 100%;
-      }
-      .intro-overlay.is-w1 .intro-line-1 .intro-pen svg,
-      .intro-overlay.is-w2 .intro-line-2 .intro-pen svg {
-        animation: penNibBob 0.22s ease-in-out infinite alternate;
-      }
-      @keyframes penNibBob {
-        from { transform: translateY(0px) rotate(0deg); }
-        to { transform: translateY(2.5px) rotate(-6deg); }
-      }
       .intro-line-1 .intro-line {
         transition: clip-path 1.05s cubic-bezier(0.35, 0.08, 0.22, 1);
-      }
-      .intro-line-1 .intro-pen {
-        transition: right 1.05s cubic-bezier(0.35, 0.08, 0.22, 1), opacity 0.2s ease;
       }
       .intro-line-2 .intro-line {
         transition: clip-path 1.35s cubic-bezier(0.35, 0.08, 0.22, 1);
       }
-      .intro-line-2 .intro-pen {
-        transition: right 1.35s cubic-bezier(0.35, 0.08, 0.22, 1), opacity 0.2s ease;
-      }
       .intro-overlay.is-w1 .intro-line-1 .intro-line {
         clip-path: inset(-18% 0 -18% 0);
       }
-      .intro-overlay.is-w1 .intro-line-1 .intro-pen {
-        right: 100%;
-        opacity: 1;
-      }
-      .intro-overlay.is-w1-end .intro-line-1 .intro-pen {
-        opacity: 0;
-      }
       .intro-overlay.is-w2 .intro-line-2 .intro-line {
         clip-path: inset(-18% 0 -18% 0);
-      }
-      .intro-overlay.is-w2 .intro-line-2 .intro-pen {
-        right: 100%;
-        opacity: 1;
-      }
-      .intro-overlay.is-w2-end .intro-line-2 .intro-pen {
-        opacity: 0;
       }
       .intro-controls {
         position: fixed;
@@ -861,21 +814,9 @@
         <p class="intro-eyebrow" dir="ltr">BADKHAT · v1.000</p>
         <div class="intro-line-wrap intro-line-1">
           <span class="intro-line">نوشتن هنر است؛</span>
-          <span class="intro-pen" id="pen1" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>
-              <path d="m15 5 4 4"/>
-            </svg>
-          </span>
         </div>
         <div class="intro-line-wrap intro-line-2">
           <span class="intro-line accent">چه خوش‌خط، <span class="intro-hl">چه بدخط.</span></span>
-          <span class="intro-pen" id="pen2" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>
-              <path d="m15 5 4 4"/>
-            </svg>
-          </span>
         </div>
       </div>
       <div class="intro-controls">
